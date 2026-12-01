@@ -1,4 +1,6 @@
-# Overlapping Forecast Inference
+<h1 align="center">Overlapping Forecast Inference</h1>
+
+<p align="center"><a href="https://limingrui679-design.github.io/overlapping-forecast-inference/"><strong>Open the results explorer</strong></a> · <a href="comparisons/README.md">Reference comparison</a> · <a href=".github/workflows/verify.yml">Verification</a></p>
 
 When a seven-day forecast comparison is updated daily, adjacent averages share six days. How much confidence should a reviewer place in the estimated advantage? This installable Python toolkit compares five intervals, preserves gaps in real calendars, and measures coverage against known simulation truths.
 
