@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "overlapping-forecast-inference"
+version = "1.0.0"
+description = "Finite-window uncertainty intervals for repeated forecast comparisons."
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+[tool.setuptools]
+packages = ["overlapci"]
+[project.scripts]
+overlap-ci = "overlapci.cli:main"
