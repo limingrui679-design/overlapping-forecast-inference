@@ -1,0 +1,5 @@
+# Forecast and observed electricity demand
+
+The ten half-year EIA-930 Balance files cover 2020 through 2024. The manifest records each official download URL and SHA-256. The reconstruction subtracts one hour from the published UTC hour-ending timestamp, matches a strictly prior observation at seven days, and requires 24 positive matched hours per region-day. Forecast and lagged losses use identical observations. [EIA data description](https://www.eia.gov/electricity/930-content/about.html) · [Source manifest](sources.json)
+
+The compressed daily table stores the region, UTC date, number of matched hours, sum of load, two sums of absolute errors and peak input value. The six-region panel is equal-region weighted each day. A primary filter of two million MW removes two extreme region-days across the complete input. Unscreened sensitivity results are also published. SHA-256 of the uncompressed CSV: `06a18d1090bc546c8d7160cc81e6c3f14da38e431dda54c0d310a6cf1357cbdc`. [Counts](coverage.json) · [Reconstruction options](../tools/sources.py)

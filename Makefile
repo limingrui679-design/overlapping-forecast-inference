@@ -1,0 +1,12 @@
+PYTHON ?= python
+.PHONY: verify reproduce analyze
+verify:
+	$(PYTHON) -m unittest discover -s tests
+	$(PYTHON) -m tools.check
+	$(PYTHON) -m overlapci.cli results/example.csv --width 7 --rho 0.745 --draws 99
+reproduce:
+	$(PYTHON) -m tools.reproduce
+analyze:
+	$(PYTHON) -m tools.study
+	$(PYTHON) -m tools.calendar_check
+	$(PYTHON) -m tools.plot

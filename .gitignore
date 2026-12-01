@@ -6,3 +6,6 @@ __pycache__/
 .ruff_cache/
 runs/
 .DS_Store
+*.egg-info/
+dist/
+build/

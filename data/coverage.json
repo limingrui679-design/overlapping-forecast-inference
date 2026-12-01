@@ -1,0 +1,8 @@
+{
+  "complete_region_days": 10833,
+  "content_sha256": "06a18d1090bc546c8d7160cc81e6c3f14da38e431dda54c0d310a6cf1357cbdc",
+  "matched_hours": 261442,
+  "primary_excluded_extreme_days": 2,
+  "raw_rows": 2746486,
+  "source_files": 10
+}
