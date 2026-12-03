@@ -36,9 +36,26 @@ def window_weights(dates, width):
 def ar1_quadratic(positions, weights, rho):
     if not np.isfinite(rho) or abs(rho) >= 1:
         raise ValueError("correlation must lie strictly between -1 and 1")
-    carry = 0.0
-    total = float(weights @ weights)
-    for i, gap in enumerate(np.diff(positions), start=1):
-        carry = rho ** int(gap) * (carry + weights[i - 1])
-        total += 2 * weights[i] * carry
-    return total
+    days = np.asarray(positions)
+    w = np.asarray(weights, dtype=float)
+    if (
+        days.ndim != 1
+        or not len(days)
+        or days.dtype.kind not in "iu"
+        or w.shape != days.shape
+        or not np.isfinite(w).all()
+        or np.any(days[1:] <= days[:-1])
+    ):
+        raise ValueError(
+            "expected strictly increasing integer positions and aligned finite weights"
+        )
+    # Express the weighted sum in independent AR innovations. Every term in
+    # its variance is nonnegative, even when consecutive losses almost cancel.
+    tail = float(w[-1])
+    variance = 0.0
+    for i in range(len(days) - 1, 0, -1):
+        gap = int(days[i]) - int(days[i - 1])
+        phi = rho**gap
+        variance += (1 - abs(phi)) * (1 + abs(phi)) * tail**2
+        tail = w[i - 1] + phi * tail
+    return float(tail**2 + variance)
