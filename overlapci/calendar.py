@@ -4,7 +4,8 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from .intervals import critical, mean_variance, symmetric
+from .intervals import critical, symmetric
+from .sparse import ar1_quadratic, window_weights
 
 
 @dataclass(frozen=True)
@@ -44,22 +45,22 @@ def geometry(dates, width):
 
 
 def calendar_interval(dates, values, width=7, *, rho=0.0, confidence=0.95):
-    positions, w, k = geometry(dates, width)
+    positions, w, k = window_weights(dates, width)
     x = np.asarray(values, dtype=float)
     if (
-        len(x) != len(positions)
+        x.ndim != 1
+        or len(x) != len(positions)
         or len(x) < 2
-        or x.ndim != 1
         or not np.isfinite(x).all()
     ):
         raise ValueError("one finite paired loss per date required")
     if not 0 < confidence < 1:
         raise ValueError("invalid confidence level")
     out = symmetric(
-        w[positions] @ x,
-        np.sqrt(mean_variance(w, rho, x.var(ddof=1))),
+        w @ x,
+        np.sqrt(ar1_quadratic(positions, w, rho) * x.var(ddof=1)),
         critical((1 + confidence) / 2, 0),
     )
     return CalendarEstimate(
-        out.estimate, out.low, out.high, len(x), k, len(x) - width + 1 - k, len(w)
+        out.estimate, out.low, out.high, len(x), k, len(x) - width + 1 - k, int(positions[-1]) + 1
     )

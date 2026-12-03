@@ -14,6 +14,12 @@ We matched published day-ahead electricity forecasts to a same-hour, prior-week 
 
 Across 698 held-out days with all six regions present, 619 complete seven-day windows gave an equal-region average difference of **−4.64 percentage points** (working AR interval **−5.46 to −3.81**). Concatenating observations across missing days would create **73 artificial windows**. The longest uninterrupted run spanned 303 days and gave −4.72 points. Both estimates have explicit calendars and denominators. [All complete windows](results/calendar.csv) · [Contiguous-run comparisons](results/observed.csv)
 
+### Inference without allocating every missing calendar day
+
+The inference routine counts each observation’s membership in complete windows from its consecutive run. It advances the AR(1) covariance recurrence by the actual elapsed days between observations. Runtime and working memory scale with the number of observations, even when gaps span years.
+
+On screened 2023–24 EIA series, all 21 region/window combinations reproduced the published dense-calendar point estimates and interval endpoints. In the six-region joint series there were 484 valid 28-day windows. Compressing missing dates would have created 187 additional windows. Under the frozen working correlation, the valid windows gave an effective 80.60 independent days. [EIA replay and effective sample size](comparisons/sparse-calendar.csv) · [Sparse calculation](overlapci/sparse.py)
+
 ### Which interval covered the true effect?
 
 For 90 days, seven-day windows and a Gaussian process calibrated to the electricity data, each row below uses the same 1,000 independent simulated paths. The target mean is known. The nominal coverage is 95%.
