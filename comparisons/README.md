@@ -17,3 +17,11 @@ The working-AR result is conditional on its dependence model. The repeated-trial
 Install the reference environment with `python -m pip install -r comparisons/requirements.txt`. From the repository root, run `python -m comparisons.check`. The command recomputes every row of the public comparison.
 
 [Upstream project](https://github.com/statsmodels/statsmodels) · [Upstream source snapshot inspected](https://github.com/statsmodels/statsmodels/tree/c16ae948c5e9ba662471aee18ca12bc56a7c9280)
+
+### Inference without allocating every missing calendar day
+
+Rebuild the [published results](sparse-calendar.csv) from the repository root.
+
+```sh
+python -m comparisons.sparse_calendar
+```
