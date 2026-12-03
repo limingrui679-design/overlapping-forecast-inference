@@ -52,9 +52,10 @@ def mean_variance(weights, rho, variance=1.0, kind="ar"):
         raise ValueError("kind must be ar or ma1")
     from scipy.signal import lfilter
 
-    # lfilter accumulates sum_{j<=i} rho^(i-j) w_j in linear time.
-    carry = lfilter([1.0], [1.0, -rho], w)
-    return float(variance * (2 * w @ carry - w @ w))
+    # Independent innovation weights avoid subtracting nearly equal quadratic forms.
+    tail = lfilter([1.0], [1.0, -rho], w[::-1])[::-1]
+    innovation_scale = (1 - abs(rho)) * (1 + abs(rho))
+    return float(variance * (tail[0] ** 2 + innovation_scale * np.sum(tail[1:] ** 2)))
 
 
 def draws(x, block, repetitions, rng):

@@ -25,3 +25,5 @@ Rebuild the [published results](sparse-calendar.csv) from the repository root.
 ```sh
 python -m comparisons.sparse_calendar
 ```
+
+For negative working correlations close to −1, the uncertainty of an average over even-length windows can be extremely small. Both calendar implementations now sum squared independent innovation weights. This preserves a positive variance when subtraction of covariances would round it below zero. The 100-day alternating-process regression test compares the result with an 80-digit covariance calculation. All 21 published electricity-data rows reproduce.

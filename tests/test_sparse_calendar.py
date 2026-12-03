@@ -1,4 +1,7 @@
 import unittest
+from decimal import Decimal, localcontext
+
+from overlapci.intervals import mean_variance
 
 import numpy as np
 
@@ -26,3 +29,18 @@ class SparseTest(unittest.TestCase):
         fit = calendar_interval(dates, [1, 3, 5, 7], 2, rho=0.6)
         self.assertEqual((fit.valid_windows, fit.calendar_span), (2, 120000002))
         self.assertEqual(fit.center, 4.0)
+
+    def test_nearly_alternating_process_against_high_precision_covariance(self):
+        n = 100
+        rho = float(np.nextafter(-1.0, 0.0))
+        w = np.full(n, 1 / n)
+        with localcontext() as ctx:
+            ctx.prec = 80
+            r = Decimal.from_float(rho)
+            weight = Decimal.from_float(float(w[0]))
+            truth = float(
+                weight**2 * (n + 2 * sum((n - h) * r**h for h in range(1, n)))
+            )
+        for result in (ar1_quadratic(np.arange(n), w, rho), mean_variance(w, rho)):
+            self.assertGreater(result, 0)
+            self.assertAlmostEqual(result / truth, 1.0, places=10)
