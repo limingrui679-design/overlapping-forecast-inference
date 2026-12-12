@@ -6,6 +6,8 @@ Seven-day windows share days. Regional electricity forecasts also share demand s
 
 [![Six by six training correlation matrix paired with held-out working intervals for a seven-day forecast comparison across six EIA balancing authorities.](comparisons/regional.png)](https://limingrui679-design.github.io/overlapping-forecast-inference/)
 
+[Test future four-week predictions](https://limingrui679-design.github.io/overlapping-forecast-inference/blocks.html) · [22 later periods](comparisons/BLOCKS.md)
+
 ## A 50% difference in interval width
 
 | 2023–24 working model | Equal-region estimate | 95% interval, percentage points |

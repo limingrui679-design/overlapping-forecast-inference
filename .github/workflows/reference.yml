@@ -20,3 +20,5 @@ jobs:
           diff -u comparisons/sparse-calendar.csv "$RUNNER_TEMP/comparison.csv"
       - name: Reproduce cross-region covariance on held-out calendars
         run: python -m comparisons.regional
+      - name: Validate disjoint future block forecasts
+        run: python -m comparisons.block_prediction --check
