@@ -12,6 +12,10 @@ Seven-day windows share days. Regional electricity forecasts also share demand s
 
 Across 28 calendar offsets, the frozen interval covered 76.8% of later blocks on average. Using the most recent 24 blocks raised coverage to 79.8%, with wider intervals and a worse average interval score. [Methods and results](validation/README.md)
 
+**[Test regional transfer ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html)** · 14 grid operators · 28 calendar offsets · 3 reporting lags
+
+In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score. [Methods and results](transfer/README.md)
+
 ## A 50% difference in interval width
 
 | 2023–24 working model | Equal-region estimate | 95% interval, percentage points |
