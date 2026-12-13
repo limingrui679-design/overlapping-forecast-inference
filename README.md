@@ -8,6 +8,10 @@ Seven-day windows share days. Regional electricity forecasts also share demand s
 
 [Test future four-week predictions](https://limingrui679-design.github.io/overlapping-forecast-inference/blocks.html) · [22 later periods](comparisons/BLOCKS.md)
 
+**[Shift the calendar ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/stress.html)** · 6 regions · 28 phases · 196 comparisons
+
+Across 28 calendar offsets, the frozen interval covered 76.8% of later blocks on average. Using the most recent 24 blocks raised coverage to 79.8%, with wider intervals and a worse average interval score. [Methods and results](validation/README.md)
+
 ## A 50% difference in interval width
 
 | 2023–24 working model | Equal-region estimate | 95% interval, percentage points |
