@@ -2,6 +2,7 @@ PYTHON ?= python
 .PHONY: verify reproduce analyze
 verify:
 	$(PYTHON) vintage/replay.py --check
+	$(PYTHON) vintage/sequence.py --check
 	$(PYTHON) -m unittest discover -s tests
 	$(PYTHON) -m tools.check
 	$(PYTHON) -m overlapci.cli results/example.csv --width 7 --rho 0.745 --draws 99

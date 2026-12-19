@@ -1,5 +1,7 @@
 # Would a later data release change the forecast comparison?
 
+**[Longer test: 25 starts across 2025–26](SEQUENCE.md)** · 38 pinned files, 340 paired outcomes and 469 operator exclusion checks. The five-start comparison below uses its own calendar and update window.
+
 The live decision is whether to update a local prediction interval when new reports arrive. The frozen baseline uses the same operator's history. This is a separate time test from the [geographic transfer study](../transfer/).
 
 | History | Earlier coverage | Earlier score | Dec 14 coverage | Dec 14 score |

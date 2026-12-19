@@ -70,6 +70,24 @@
 <div class="split"><figure><figcaption>Coverage (%)</figcaption><div class="line"><span>Source</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:89.515500%"></i></span><b>89.52</b></div><div class="line"><span>Local frozen</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:93.953600%"></i></span><b>93.95</b></div><div class="line"><span>Rolling local</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:88.554700%"></i></span><b>88.55</b></div><div class="line"><span>Shrinkage</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:90.110700%"></i></span><b>90.11</b></div><div class="line"><span>Shifted</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:71.063100%"></i></span><b>71.06</b></div><div class="line"><span>Envelope</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:88.554700%"></i></span><b>88.55</b></div></figure>
 <table><caption>PJM · 28 d delay · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Covered (%)</th><th scope="col">Width</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Source</th><td data-name="Covered (%)">89.52</td><td data-name="Width">8.68</td><td data-name="Score">9.44</td></tr><tr><th scope="row">Local frozen</th><td data-name="Covered (%)">93.95</td><td data-name="Width">9.24</td><td data-name="Score">9.70</td></tr><tr><th scope="row">Rolling local</th><td data-name="Covered (%)">88.55</td><td data-name="Width">8.78</td><td data-name="Score">9.60</td></tr><tr><th scope="row">Shrinkage</th><td data-name="Covered (%)">90.11</td><td data-name="Width">8.75</td><td data-name="Score">9.50</td></tr><tr><th scope="row">Shifted</th><td data-name="Covered (%)">71.06</td><td data-name="Width">8.78</td><td data-name="Score">12.49</td></tr><tr><th scope="row">Envelope</th><td data-name="Covered (%)">88.55</td><td data-name="Width">9.92</td><td data-name="Score">10.73</td></tr></tbody></table></div></article>
 <aside><b>Interpretation</b>SWPP has just 41.59% rolling coverage. A shift adjustment reaches 69.13% there but weakens coverage across regions. The shift checks are exploratory. Reporting lags are scenarios applied to historical files.</aside></section>
+<section class="card" aria-labelledby="sequence">
+<p class="kicker">Archive replay · 25 starts · 2025–26</p>
+<h2 id="sequence">Which grids benefit from updating?</h2>
+<p class="hint">Updating the forecast interval beat the frozen benchmark in nine of 14 grids. Each update used only archived reports available before the start. Scores below use December 14 outcomes on matched days.</p>
+<div class="split">
+<table><caption>28-day intervals · lower scores are better</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Covered</th><th scope="col">Score</th></tr></thead>
+<tbody>
+<tr><th scope="row">Frozen</th><td data-name="Covered">265 / 340</td><td data-name="Score">15.98</td></tr>
+<tr><th scope="row">Updated</th><td data-name="Covered">288 / 340</td><td data-name="Score">13.85</td></tr>
+</tbody></table>
+<div><h3>Three grids can change the verdict</h3>
+<p>Updating wins after omitting any 84-day stretch of three starts. Remove AZPS, SWPP and TVA together and the frozen band wins by 0.13 points. This is the only reversal among 364 three-grid exclusions.</p></div>
+</div>
+<aside><b>What changed after revision?</b> Of 326 pairs observed on two different release dates, 29 changed value. None crossed an updated interval boundary. The last 14 pairs share one release; another 10 lacked enough matched days.</aside>
+<p class="links"><a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/vintage/SEQUENCE.md">Inspect the archive study ↗</a>
+<a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/vintage/sequence.json">All 350 predictions ↗</a></p>
+</section>
 <section class="card" aria-labelledby="vintage"><h2 id="vintage">Did revisions change the verdict?</h2>
 <p>July–November 2026 · 14 operators · 7 dated snapshots</p>
 <p>Later reports changed 7 of 68 outcomes. None moved across an interval boundary. Both local methods covered 54 blocks. Updating only with history available before each forecast lowered the later interval score from 15.33 to 15.03.</p>

@@ -16,6 +16,8 @@ Across 28 calendar offsets, the frozen interval covered 76.8% of later blocks on
 
 In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score. [Methods and results](transfer/README.md)
 
+**[Which grids benefit from updating?](vintage/SEQUENCE.md)** Across 25 forecast starts in 2025–26, a rolling interval scored better in nine of 14 regions. Using only reports available before each start lowered the pooled score from 15.98 to 13.85 on 340 matched outcomes. Removing AZPS, SWPP and TVA together reverses the result. [Explore the release comparison ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#sequence)
+
 **[Would revisions change the verdict?](vintage/)** Seven dated EIA-930 snapshots let us reconstruct what was available before each forecast. Seven of 68 paired block outcomes changed by December 14. None crossed an interval boundary. Updating with available local history lowered the later interval score from 15.33 to 15.03 at the same coverage (54/68).
 
 The gain reverses when the final period is omitted. Keep the frozen baseline in the comparison.
