@@ -61,3 +61,30 @@ tr{margin-bottom:10px}
 aside{padding:12px}
 }
 @media print{body{background:white}.hero,.split{display:block}.links,select,label{display:none}tr,.line{break-inside:avoid}.track{print-color-adjust:exact}}
+
+/* Fixed scales across periods within each operator. */
+.card + .card{margin-top:20px}
+.clock-audit{scroll-margin-top:16px}
+.clock-grid{display:grid;grid-template-columns:1fr 1fr;gap:4%}
+.clock-sample{min-width:0}
+.clock-sample .kicker{color:#39535c;font-size:12px;margin-bottom:3px}
+.clock-sample h3{font:normal 28px/1.16 Georgia,serif}
+.clock-sample label{margin:12px 0;justify-content:space-between;border-block:1px solid #dce3df;padding:8px 0}
+.clock-sample select{min-width:138px}
+.clock-row{display:grid;grid-template-columns:90px 1fr 62px;align-items:center;gap:9px;min-height:35px;font-size:15px;font-variant-numeric:tabular-nums}
+.clock-row b{text-align:right}
+.clock-rail{background:#eef1ef;height:12px;border-radius:2px}
+.clock-rail i{display:block;height:100%;background:var(--ink);border-radius:2px}
+.clock-row:nth-child(2) i{background:#14655c}
+.clock-row:last-child i{background:#556975}
+.clock-sample>p:last-child,.clock-audit details p{margin-top:12px;color:#354f58;font-size:16px}
+.clock-audit details{margin-top:18px}
+.clock-audit .links{margin-bottom:0}
+@media(max-width:790px){
+.clock-grid{grid-template-columns:1fr;gap:22px}
+.clock-sample+.clock-sample{padding-top:18px;border-top:1px solid #cbd6d2}
+}
+@media(max-width:430px){
+.clock-row{grid-template-columns:82px 1fr 56px;gap:7px;font-size:14px}
+.clock-sample .kicker{font-size:11px}
+}

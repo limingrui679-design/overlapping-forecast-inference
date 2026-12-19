@@ -28,3 +28,15 @@ menu.addEventListener("keydown", event => {
   menu.selectedIndex = index;
   menu.dispatchEvent(new Event("change", { bubbles: true }));
 });
+
+// The two clocks describe different operators. Keep their period choices independent.
+for (const sample of document.querySelectorAll(".clock-sample")) {
+  const period = sample.querySelector("select");
+  const update = () => {
+    for (const view of sample.querySelectorAll("[data-issue]")) {
+      view.hidden = view.id !== period.value;
+    }
+  };
+  period.addEventListener("change", update);
+  update();
+}

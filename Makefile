@@ -1,6 +1,8 @@
 PYTHON ?= python
 .PHONY: verify reproduce analyze
 verify:
+	$(PYTHON) -m operator_clocks.replay --check
+	$(PYTHON) -m operator_clocks.panel --check
 	$(PYTHON) -m nyiso.replay --check
 	$(PYTHON) vintage/replay.py --check
 	$(PYTHON) vintage/sequence.py --check
