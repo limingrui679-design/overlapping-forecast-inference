@@ -1,6 +1,7 @@
 PYTHON ?= python
 .PHONY: verify reproduce analyze
 verify:
+	$(PYTHON) -m nyiso.replay --check
 	$(PYTHON) vintage/replay.py --check
 	$(PYTHON) vintage/sequence.py --check
 	$(PYTHON) -m unittest discover -s tests

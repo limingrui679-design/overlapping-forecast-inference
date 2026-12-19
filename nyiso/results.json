@@ -1,0 +1,371 @@
+{
+  "ledger_sha256": "a89e29a75b2fb3507397d0883d3d0ef8ed7e72cdd4aba8093e1538ba48637963",
+  "source_manifest_sha256": "495c3abc3935289378099aadfe50ba784e5021a4493e269e6f2412cf27c5c012",
+  "transfer_manifest_sha256": "c005c1a6a8bbb1fc77a989339dd4a500532ee7b828a4739bbb5d3fcfb062c9d9",
+  "working_rho": 0.7450089116195397,
+  "years": {
+    "2024": {
+      "clock_exclusions": {
+        "2024-02-16": [
+          "week"
+        ],
+        "2024-02-17": [
+          "week"
+        ],
+        "2024-02-19": [
+          "week"
+        ],
+        "2024-03-25": [
+          "current"
+        ],
+        "2024-03-26": [
+          "prior"
+        ],
+        "2024-04-27": [
+          "current"
+        ],
+        "2024-04-28": [
+          "prior"
+        ]
+      },
+      "eia_forecast_exact": 8738,
+      "eia_forecast_nonpositive": 46,
+      "eia_incomplete_days": {
+        "2024-01-17": {
+          "eia_load": 1
+        },
+        "2024-06-28": {
+          "eia_forecast": 23
+        },
+        "2024-10-09": {
+          "eia_load": 2
+        },
+        "2024-10-13": {
+          "eia_forecast": 23
+        }
+      },
+      "eia_load_nonpositive": 3,
+      "eia_load_rounded_match": 8778,
+      "extra_eight_hours": {
+        "days": 359,
+        "hours": 8616,
+        "mean_daily_error_pct": {
+          "forecast": 2.805739,
+          "prior": 3.079898,
+          "week": 8.581971
+        },
+        "seven_day_windows": 334,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 19,
+          "daily_difference_pp": -0.274158,
+          "days_better": 239,
+          "weekly_difference_pp": -0.280399,
+          "weekly_working_interval_pp": [
+            -0.475617,
+            -0.085182
+          ],
+          "windows_better": 278,
+          "worst_window_difference_pp": 0.658223
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 19,
+          "daily_difference_pp": -5.776232,
+          "days_better": 307,
+          "weekly_difference_pp": -5.769006,
+          "weekly_working_interval_pp": [
+            -7.628785,
+            -3.909226
+          ],
+          "windows_better": 326,
+          "worst_window_difference_pp": 0.45914
+        }
+      },
+      "extra_sixteen_hours": {
+        "days": 300,
+        "hours": 7200,
+        "mean_daily_error_pct": {
+          "forecast": 2.791956,
+          "prior": 3.028719,
+          "week": 8.911914
+        },
+        "seven_day_windows": 110,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 184,
+          "daily_difference_pp": -0.236763,
+          "days_better": 193,
+          "weekly_difference_pp": -0.187253,
+          "weekly_working_interval_pp": [
+            -0.429409,
+            0.054903
+          ],
+          "windows_better": 86,
+          "worst_window_difference_pp": 0.658223
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 184,
+          "daily_difference_pp": -6.119957,
+          "days_better": 262,
+          "weekly_difference_pp": -6.208951,
+          "weekly_working_interval_pp": [
+            -8.607736,
+            -3.810165
+          ],
+          "windows_better": 103,
+          "worst_window_difference_pp": 0.45914
+        }
+      },
+      "matched": {
+        "days": 355,
+        "hours": 8520,
+        "mean_daily_error_pct": {
+          "forecast": 2.798743,
+          "prior": 3.068486,
+          "week": 8.507512
+        },
+        "seven_day_windows": 309,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 40,
+          "daily_difference_pp": -0.269743,
+          "days_better": 236,
+          "weekly_difference_pp": -0.277602,
+          "weekly_working_interval_pp": [
+            -0.475846,
+            -0.079358
+          ],
+          "windows_better": 258,
+          "worst_window_difference_pp": 0.658223
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 40,
+          "daily_difference_pp": -5.708769,
+          "days_better": 304,
+          "weekly_difference_pp": -5.700133,
+          "weekly_working_interval_pp": [
+            -7.5428,
+            -3.857466
+          ],
+          "windows_better": 301,
+          "worst_window_difference_pp": 0.45914
+        }
+      },
+      "matched_eia_outcome_pct": {
+        "eia_forecast": 2.798783,
+        "prior": 3.068323,
+        "week": 8.506826
+      },
+      "operator_days": 366,
+      "operator_hours": 8784,
+      "strict": {
+        "days": 359,
+        "hours": 8616,
+        "mean_daily_error_pct": {
+          "forecast": 2.805739,
+          "prior": 3.079898,
+          "week": 8.581971
+        },
+        "seven_day_windows": 334,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 19,
+          "daily_difference_pp": -0.274158,
+          "days_better": 239,
+          "weekly_difference_pp": -0.280399,
+          "weekly_working_interval_pp": [
+            -0.475617,
+            -0.085182
+          ],
+          "windows_better": 278,
+          "worst_window_difference_pp": 0.658223
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 19,
+          "daily_difference_pp": -5.776232,
+          "days_better": 307,
+          "weekly_difference_pp": -5.769006,
+          "weekly_working_interval_pp": [
+            -7.628785,
+            -3.909226
+          ],
+          "windows_better": 326,
+          "worst_window_difference_pp": 0.45914
+        }
+      }
+    },
+    "2025": {
+      "clock_exclusions": {
+        "2025-01-17": [
+          "week"
+        ],
+        "2025-02-06": [
+          "current"
+        ],
+        "2025-02-07": [
+          "prior"
+        ],
+        "2025-05-08": [
+          "current"
+        ],
+        "2025-05-09": [
+          "prior"
+        ]
+      },
+      "eia_forecast_exact": 8714,
+      "eia_forecast_nonpositive": 46,
+      "eia_incomplete_days": {
+        "2025-01-15": {
+          "eia_load": 2
+        },
+        "2025-03-14": {
+          "eia_forecast": 23
+        },
+        "2025-09-09": {
+          "eia_forecast": 23
+        }
+      },
+      "eia_load_nonpositive": 2,
+      "eia_load_rounded_match": 8757,
+      "extra_eight_hours": {
+        "days": 360,
+        "hours": 8640,
+        "mean_daily_error_pct": {
+          "forecast": 2.695061,
+          "prior": 2.995116,
+          "week": 8.758506
+        },
+        "seven_day_windows": 336,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 18,
+          "daily_difference_pp": -0.300055,
+          "days_better": 224,
+          "weekly_difference_pp": -0.291956,
+          "weekly_working_interval_pp": [
+            -0.514004,
+            -0.069908
+          ],
+          "windows_better": 282,
+          "worst_window_difference_pp": 0.540192
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 18,
+          "daily_difference_pp": -6.063444,
+          "days_better": 314,
+          "weekly_difference_pp": -6.335036,
+          "weekly_working_interval_pp": [
+            -8.284098,
+            -4.385974
+          ],
+          "windows_better": 332,
+          "worst_window_difference_pp": 0.826801
+        }
+      },
+      "extra_sixteen_hours": {
+        "days": 300,
+        "hours": 7201,
+        "mean_daily_error_pct": {
+          "forecast": 2.750429,
+          "prior": 3.047923,
+          "week": 8.740174
+        },
+        "seven_day_windows": 90,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 204,
+          "daily_difference_pp": -0.297494,
+          "days_better": 186,
+          "weekly_difference_pp": -0.223658,
+          "weekly_working_interval_pp": [
+            -0.53303,
+            0.085715
+          ],
+          "windows_better": 73,
+          "worst_window_difference_pp": 0.258597
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 204,
+          "daily_difference_pp": -5.989745,
+          "days_better": 258,
+          "weekly_difference_pp": -5.94699,
+          "weekly_working_interval_pp": [
+            -8.619458,
+            -3.274521
+          ],
+          "windows_better": 90,
+          "worst_window_difference_pp": -0.154882
+        }
+      },
+      "matched": {
+        "days": 357,
+        "hours": 8568,
+        "mean_daily_error_pct": {
+          "forecast": 2.698748,
+          "prior": 2.995839,
+          "week": 8.764887
+        },
+        "seven_day_windows": 320,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 31,
+          "daily_difference_pp": -0.297091,
+          "days_better": 222,
+          "weekly_difference_pp": -0.291162,
+          "weekly_working_interval_pp": [
+            -0.515813,
+            -0.06651
+          ],
+          "windows_better": 268,
+          "worst_window_difference_pp": 0.540192
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 31,
+          "daily_difference_pp": -6.066139,
+          "days_better": 312,
+          "weekly_difference_pp": -6.324297,
+          "weekly_working_interval_pp": [
+            -8.300173,
+            -4.34842
+          ],
+          "windows_better": 316,
+          "worst_window_difference_pp": 0.826801
+        }
+      },
+      "matched_eia_outcome_pct": {
+        "eia_forecast": 2.69876,
+        "prior": 2.995853,
+        "week": 8.764908
+      },
+      "operator_days": 365,
+      "operator_hours": 8760,
+      "strict": {
+        "days": 360,
+        "hours": 8640,
+        "mean_daily_error_pct": {
+          "forecast": 2.695061,
+          "prior": 2.995116,
+          "week": 8.758506
+        },
+        "seven_day_windows": 336,
+        "vs_prior": {
+          "artificial_windows_if_compressed": 18,
+          "daily_difference_pp": -0.300055,
+          "days_better": 224,
+          "weekly_difference_pp": -0.291956,
+          "weekly_working_interval_pp": [
+            -0.514004,
+            -0.069908
+          ],
+          "windows_better": 282,
+          "worst_window_difference_pp": 0.540192
+        },
+        "vs_week": {
+          "artificial_windows_if_compressed": 18,
+          "daily_difference_pp": -6.063444,
+          "days_better": 314,
+          "weekly_difference_pp": -6.335036,
+          "weekly_working_interval_pp": [
+            -8.284098,
+            -4.385974
+          ],
+          "windows_better": 332,
+          "worst_window_difference_pp": 0.826801
+        }
+      }
+    }
+  }
+}
