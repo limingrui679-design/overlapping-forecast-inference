@@ -11,7 +11,7 @@ function matrix(data){
     data.regions.forEach((s,j)=>{
       const x=data.correlation[i][j],btn=element("button",x.toFixed(2));
       btn.style.backgroundColor=x < 0 ? "hsl(19 35% "+(18+Math.min(1,Math.abs(x))*22)+"%)" : "hsl(168 40% "+(14+x*21)+"%)";
-      btn.setAttribute("aria-label",r+" and "+s+", correlation "+x.toFixed(3));
+      btn.setAttribute("aria-label",btn.textContent+", correlation between "+r+" and "+s);
       btn.setAttribute("aria-pressed","false");
       btn.addEventListener("click",()=>{grid.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed","false"));btn.setAttribute("aria-pressed","true");get("pair").textContent=r+" × "+s+" · correlation "+x.toFixed(3);});
       grid.append(btn);
