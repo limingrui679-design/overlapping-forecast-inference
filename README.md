@@ -18,6 +18,10 @@ In eight new regions with a 28-day reporting delay, frozen source intervals cove
 
 **[Which grids benefit from updating?](vintage/SEQUENCE.md)** Across 25 forecast starts in 2025–26, a rolling interval scored better in nine of 14 regions. Using only reports available before each start lowered the pooled score from 15.98 to 13.85 on 340 matched outcomes. Removing AZPS, SWPP and TVA together reverses the result. [Explore the release comparison ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#sequence)
 
+**[Does waiting improve the forecast?](gb_clock/)** Across all 365 days of 2025 in Great Britain, the national demand forecast available by 22:00 averaged 2.41% error, compared with 2.53% at 16:00. In the fourth quarter the 19:00 forecast was more accurate than the 22:00 forecast. [Compare quarters ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#gb-clock)
+
+Contains BMRS data © Elexon Limited copyright and database right 2024–2025. [Licence](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/)
+
 **[Which forecast could you have used yesterday?](operator_clocks/)** New England’s 2025 forecasts created the previous day averaged 3.27% error, compared with 2.36% for the federal archive on the same 364 days. In Texas, 120 timestamped releases let us compare all 24 prior-day editions across five dates. The last edition beat the first on three. [Explore quarterly and daily comparisons ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#operator-clocks)
 
 **[How much does a newer forecast help?](nyiso/)** Across 719 New York delivery days in 2024–25, the day-ahead forecast beat the previous operator file in 560 of 670 complete seven-day windows. Requiring 16 hours of clearance between file clocks leaves only 200 windows, and both annual working intervals include zero. [File timestamps and benchmarks](nyiso/results.json)

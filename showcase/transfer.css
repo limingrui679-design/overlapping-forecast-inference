@@ -88,3 +88,9 @@ aside{padding:12px}
 .clock-row{grid-template-columns:82px 1fr 56px;gap:7px;font-size:14px}
 .clock-sample .kicker{font-size:11px}
 }
+#gb-clock .clock-row:nth-child(2) i{background:#4a668e}
+#gb-clock .clock-row:nth-child(3) i{background:#14655c}
+.gb-note h3{font:normal 28px/1.16 Georgia,serif}
+.gb-note p:first-child{color:#39535c;font-size:12px;margin-bottom:3px}
+.gb-note p:not(:first-child){margin:14px 0 0;color:#354f58;font-size:16px}
+@media(max-width:790px){.gb-note{padding-top:18px;border-top:1px solid #cbd6d2}}

@@ -1,6 +1,9 @@
 PYTHON ?= python
 .PHONY: verify reproduce analyze
 verify:
+	$(PYTHON) -m gb_clock.replay --check
+	$(PYTHON) -m gb_clock.decision --check
+	$(PYTHON) -m gb_clock.panel --check
 	$(PYTHON) -m operator_clocks.replay --check
 	$(PYTHON) -m operator_clocks.panel --check
 	$(PYTHON) -m nyiso.replay --check

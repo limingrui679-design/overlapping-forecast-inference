@@ -1,0 +1,160 @@
+{
+  "age_range_minutes": {
+    "16": [
+      7,
+      13
+    ],
+    "19": [
+      12,
+      14
+    ],
+    "22": [
+      11,
+      43
+    ]
+  },
+  "annual": {
+    "days": 365,
+    "equal_days": 43,
+    "last_better_days": 195,
+    "mean_daily_error_pct": {
+      "16": 2.533084,
+      "19": 2.450289,
+      "22": 2.410845,
+      "week": 8.331626
+    },
+    "periods": 17520
+  },
+  "attribution": "Contains BMRS data © Elexon Limited copyright and database right 2024–2025.",
+  "complete_issues": 7299,
+  "drop_one_month_daily_range_pp": [
+    -0.139376,
+    -0.102908
+  ],
+  "excluded_days": {},
+  "fresh_30_minutes": {
+    "days": 364,
+    "equal_days": 43,
+    "last_better_days": 194,
+    "mean_daily_error_pct": {
+      "16": 2.532298,
+      "19": 2.449276,
+      "22": 2.410228,
+      "week": 8.345238
+    },
+    "periods": 17472
+  },
+  "incomplete_issues": 7,
+  "last_minus_first_daily_pp": -0.122238,
+  "last_minus_first_weekly": {
+    "difference_pp": -0.120354,
+    "last_better_windows": 266,
+    "windows": 359,
+    "working_95_pp": {
+      "14": [
+        -0.167895,
+        -0.072813
+      ],
+      "28": [
+        -0.172202,
+        -0.068506
+      ],
+      "7": [
+        -0.163929,
+        -0.07678
+      ]
+    }
+  },
+  "last_minus_middle_weekly": {
+    "difference_pp": -0.040113,
+    "last_better_windows": 213,
+    "windows": 359,
+    "working_95_pp": {
+      "14": [
+        -0.070126,
+        -0.0101
+      ],
+      "28": [
+        -0.073171,
+        -0.007055
+      ],
+      "7": [
+        -0.069377,
+        -0.010849
+      ]
+    }
+  },
+  "last_minus_week_weekly": {
+    "difference_pp": -5.889617,
+    "last_better_windows": 359,
+    "windows": 359,
+    "working_95_pp": {
+      "14": [
+        -6.629874,
+        -5.14936
+      ],
+      "28": [
+        -6.670117,
+        -5.109117
+      ],
+      "7": [
+        -6.547305,
+        -5.231929
+      ]
+    }
+  },
+  "licence": "https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/",
+  "publication_windows": 419,
+  "quarters": {
+    "1": {
+      "days": 90,
+      "equal_days": 8,
+      "last_better_days": 59,
+      "mean_daily_error_pct": {
+        "16": 2.454093,
+        "19": 2.308135,
+        "22": 2.215713,
+        "week": 10.28665
+      },
+      "periods": 4318
+    },
+    "2": {
+      "days": 91,
+      "equal_days": 11,
+      "last_better_days": 40,
+      "mean_daily_error_pct": {
+        "16": 2.778077,
+        "19": 2.769064,
+        "22": 2.725749,
+        "week": 7.664333
+      },
+      "periods": 4368
+    },
+    "3": {
+      "days": 92,
+      "equal_days": 12,
+      "last_better_days": 48,
+      "mean_daily_error_pct": {
+        "16": 2.648303,
+        "19": 2.597536,
+        "22": 2.54775,
+        "week": 7.726386
+      },
+      "periods": 4416
+    },
+    "4": {
+      "days": 92,
+      "equal_days": 12,
+      "last_better_days": 48,
+      "mean_daily_error_pct": {
+        "16": 2.252808,
+        "19": 2.126798,
+        "22": 2.15335,
+        "week": 7.684385
+      },
+      "periods": 4418
+    }
+  },
+  "source_lock_sha256": "e5575cd6db80059ffdb3b7446d9a0e32b31d9f21fb0efd20ef7aa024a92b94d0",
+  "unchanged_profiles": 43
+}

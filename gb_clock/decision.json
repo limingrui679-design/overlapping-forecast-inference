@@ -1,0 +1,255 @@
+{
+  "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2024\u20132025.",
+  "average_movement_pct": 0.943181,
+  "changed_days": 160,
+  "last_training_date": "2025-06-28",
+  "licence": "https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/",
+  "revise_break_even": 0.10603,
+  "rule_frozen_utc": "2025-06-29T23:00:00+00:00",
+  "scenarios": [
+    {
+      "changes": 160,
+      "cost_per_change_unit": 0,
+      "cutoff_bps": 0,
+      "learned_minus_hold": {
+        "difference_pp": -0.10021,
+        "last_better_windows": 130,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            -0.161959,
+            -0.038461
+          ],
+          "28": [
+            -0.164733,
+            -0.035687
+          ],
+          "7": [
+            -0.156416,
+            -0.044005
+          ]
+        }
+      },
+      "learned_minus_revise": {
+        "difference_pp": 0.0,
+        "last_better_windows": 0,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            0.0,
+            0.0
+          ],
+          "28": [
+            0.0,
+            0.0
+          ],
+          "7": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "mean_cost_adjusted_loss": {
+        "hold": 2.450555,
+        "learned": 2.35055,
+        "revise": 2.35055
+      }
+    },
+    {
+      "changes": 69,
+      "cost_per_change_unit": 0.1,
+      "cutoff_bps": 100,
+      "learned_minus_hold": {
+        "difference_pp": -0.040874,
+        "last_better_windows": 102,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            -0.081958,
+            0.00021
+          ],
+          "28": [
+            -0.079422,
+            -0.002327
+          ],
+          "7": [
+            -0.085026,
+            0.003278
+          ]
+        }
+      },
+      "learned_minus_revise": {
+        "difference_pp": -0.034886,
+        "last_better_windows": 107,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            -0.063855,
+            -0.005916
+          ],
+          "28": [
+            -0.066006,
+            -0.003765
+          ],
+          "7": [
+            -0.060628,
+            -0.009143
+          ]
+        }
+      },
+      "mean_cost_adjusted_loss": {
+        "hold": 2.450555,
+        "learned": 2.407716,
+        "revise": 2.444868
+      }
+    },
+    {
+      "changes": 0,
+      "cost_per_change_unit": 0.25,
+      "cutoff_bps": null,
+      "learned_minus_hold": {
+        "difference_pp": 0.0,
+        "last_better_windows": 0,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            0.0,
+            0.0
+          ],
+          "28": [
+            0.0,
+            0.0
+          ],
+          "7": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "learned_minus_revise": {
+        "difference_pp": -0.135344,
+        "last_better_windows": 139,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            -0.197748,
+            -0.07294
+          ],
+          "28": [
+            -0.202449,
+            -0.06824
+          ],
+          "7": [
+            -0.193558,
+            -0.077131
+          ]
+        }
+      },
+      "mean_cost_adjusted_loss": {
+        "hold": 2.450555,
+        "learned": 2.450555,
+        "revise": 2.586345
+      }
+    },
+    {
+      "changes": 0,
+      "cost_per_change_unit": 0.5,
+      "cutoff_bps": null,
+      "learned_minus_hold": {
+        "difference_pp": 0.0,
+        "last_better_windows": 0,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            0.0,
+            0.0
+          ],
+          "28": [
+            0.0,
+            0.0
+          ],
+          "7": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "learned_minus_revise": {
+        "difference_pp": -0.370899,
+        "last_better_windows": 176,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            -0.446787,
+            -0.295011
+          ],
+          "28": [
+            -0.455774,
+            -0.286024
+          ],
+          "7": [
+            -0.441737,
+            -0.30006
+          ]
+        }
+      },
+      "mean_cost_adjusted_loss": {
+        "hold": 2.450555,
+        "learned": 2.450555,
+        "revise": 2.822141
+      }
+    },
+    {
+      "changes": 0,
+      "cost_per_change_unit": 1,
+      "cutoff_bps": null,
+      "learned_minus_hold": {
+        "difference_pp": 0.0,
+        "last_better_windows": 0,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            0.0,
+            0.0
+          ],
+          "28": [
+            0.0,
+            0.0
+          ],
+          "7": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "learned_minus_revise": {
+        "difference_pp": -0.842008,
+        "last_better_windows": 178,
+        "windows": 178,
+        "working_95_pp": {
+          "14": [
+            -0.963822,
+            -0.720194
+          ],
+          "28": [
+            -0.982321,
+            -0.701695
+          ],
+          "7": [
+            -0.953702,
+            -0.730315
+          ]
+        }
+      },
+      "mean_cost_adjusted_loss": {
+        "hold": 2.450555,
+        "learned": 2.450555,
+        "revise": 3.293731
+      }
+    }
+  ],
+  "test_begin": "2025-07-01",
+  "test_days": 184,
+  "test_end": "2025-12-31",
+  "training_days": 179
+}

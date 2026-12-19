@@ -1,0 +1,1686 @@
+{
+  "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2024\u20132025.",
+  "files": {
+    "INDO-2024-12-24.csv": {
+      "sha256": "af61cc79707970aeb9b9ed891e9b8b7ec7c803e615fb509d8b2cfd63a42fe0e3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2024-12-24T00:00Z&publishDateTimeTo=2024-12-31T00:00Z&format=csv"
+    },
+    "INDO-2024-12-31.csv": {
+      "sha256": "842de6130f7f215485c7c306c1be58e1c83cd2c9ba7c56738abf3a1d58582463",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2024-12-31T00:00Z&publishDateTimeTo=2025-01-07T00:00Z&format=csv"
+    },
+    "INDO-2025-01-07.csv": {
+      "sha256": "376fda144cbc5a48b95ac8a3018cf8df8b39a050202d149ca8d25f68b3a04dab",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-01-07T00:00Z&publishDateTimeTo=2025-01-14T00:00Z&format=csv"
+    },
+    "INDO-2025-01-14.csv": {
+      "sha256": "646436f49457f9a34cf06af1d9ccb42203cedf9ef3d88ad3a5d424059e6d9d02",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-01-14T00:00Z&publishDateTimeTo=2025-01-21T00:00Z&format=csv"
+    },
+    "INDO-2025-01-21.csv": {
+      "sha256": "ab8bd59a8e520d9452fba6d88701b560766b5d1804774e7a3a5f9898db26bb09",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-01-21T00:00Z&publishDateTimeTo=2025-01-28T00:00Z&format=csv"
+    },
+    "INDO-2025-01-28.csv": {
+      "sha256": "2133eb2539d4959f7706829e0269171d6ed3943c389029dc5b0e01e3f2b97e16",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-01-28T00:00Z&publishDateTimeTo=2025-02-04T00:00Z&format=csv"
+    },
+    "INDO-2025-02-04.csv": {
+      "sha256": "99e5b11452ab0aa9fd34e92849eccb641bc813d6e8341e1373c7ea5104f72009",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-02-04T00:00Z&publishDateTimeTo=2025-02-11T00:00Z&format=csv"
+    },
+    "INDO-2025-02-11.csv": {
+      "sha256": "29c7279dbe21aa42588d00844c835d468e141f31113720551741b1bbedbd8370",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-02-11T00:00Z&publishDateTimeTo=2025-02-18T00:00Z&format=csv"
+    },
+    "INDO-2025-02-18.csv": {
+      "sha256": "d3d9ad236a276323efccbea8235240d408687fa436d375e0df3fdd526c7185fd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-02-18T00:00Z&publishDateTimeTo=2025-02-25T00:00Z&format=csv"
+    },
+    "INDO-2025-02-25.csv": {
+      "sha256": "5f1e4f3027f5533f36b0dd82dd5ee19fe7be1e20b2a3263f4addd7ef3523312d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-02-25T00:00Z&publishDateTimeTo=2025-03-04T00:00Z&format=csv"
+    },
+    "INDO-2025-03-04.csv": {
+      "sha256": "5273fd7c7ae9537e6e671eb14fdf4944df555621cd620261df9eb84ca834a8c6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-03-04T00:00Z&publishDateTimeTo=2025-03-11T00:00Z&format=csv"
+    },
+    "INDO-2025-03-11.csv": {
+      "sha256": "9383ea995cf9cf25f1681dd1cc4448baa746ec24c96b18468b86cf235a66f254",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-03-11T00:00Z&publishDateTimeTo=2025-03-18T00:00Z&format=csv"
+    },
+    "INDO-2025-03-18.csv": {
+      "sha256": "096379ff8f57d874931a64af55be6e1ec279168e7e3314ef1cc3db8422bc1dd0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-03-18T00:00Z&publishDateTimeTo=2025-03-25T00:00Z&format=csv"
+    },
+    "INDO-2025-03-25.csv": {
+      "sha256": "a58e69e29bcdf532c58c89f5cd7ab88b4159cf5ec289b0d94fa2e607095b3aa0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-03-25T00:00Z&publishDateTimeTo=2025-04-01T00:00Z&format=csv"
+    },
+    "INDO-2025-04-01.csv": {
+      "sha256": "e654ed08f48ef25dead4cd9b15d9678163d9b190b48d00bc67c1f715fc8ac47f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-04-01T00:00Z&publishDateTimeTo=2025-04-08T00:00Z&format=csv"
+    },
+    "INDO-2025-04-08.csv": {
+      "sha256": "2cb8c21f40de883d88bf65bcb12f20e497f228802569b54a9babc7f5e426ea5a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-04-08T00:00Z&publishDateTimeTo=2025-04-15T00:00Z&format=csv"
+    },
+    "INDO-2025-04-15.csv": {
+      "sha256": "5ac262d2312a5c684d4b7a2b05adf93d5f26365be3a70ab2689eed88cfb4f747",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-04-15T00:00Z&publishDateTimeTo=2025-04-22T00:00Z&format=csv"
+    },
+    "INDO-2025-04-22.csv": {
+      "sha256": "08ca35bc972c6f197b4b66ad0e5ba4140da20f141504475e3785ad839488f966",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-04-22T00:00Z&publishDateTimeTo=2025-04-29T00:00Z&format=csv"
+    },
+    "INDO-2025-04-29.csv": {
+      "sha256": "29790a281416e69b0840df7a6a20442e89aba47b2a15e22264675093bbeca507",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-04-29T00:00Z&publishDateTimeTo=2025-05-06T00:00Z&format=csv"
+    },
+    "INDO-2025-05-06.csv": {
+      "sha256": "2631a1a03e44adfbb4c74ee06b0efb2c229eaac4ceceda54e89bfaa662063b4c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-05-06T00:00Z&publishDateTimeTo=2025-05-13T00:00Z&format=csv"
+    },
+    "INDO-2025-05-13.csv": {
+      "sha256": "81f2d449d1a1baae7d3bd7e03674da6958cd06a9bec4c10774b02bcf1e59c80a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-05-13T00:00Z&publishDateTimeTo=2025-05-20T00:00Z&format=csv"
+    },
+    "INDO-2025-05-20.csv": {
+      "sha256": "31f95bd8befbf26e06a077a7c093e43b36463c5f8a60e81f869293c967a70e72",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-05-20T00:00Z&publishDateTimeTo=2025-05-27T00:00Z&format=csv"
+    },
+    "INDO-2025-05-27.csv": {
+      "sha256": "573b13d9e054936bb738c802a0f4b6728227cecfca25a5543fbb8ffe0df5004a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-05-27T00:00Z&publishDateTimeTo=2025-06-03T00:00Z&format=csv"
+    },
+    "INDO-2025-06-03.csv": {
+      "sha256": "8d1e300aac26420dedbf000b6aeb3f3c662042c4d924251ccd1f8bda1a01d15b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-06-03T00:00Z&publishDateTimeTo=2025-06-10T00:00Z&format=csv"
+    },
+    "INDO-2025-06-10.csv": {
+      "sha256": "652c9a6383840bbce8f3f19f3b75f2499b86d9f91e9412e4ff39e6e24063a55d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-06-10T00:00Z&publishDateTimeTo=2025-06-17T00:00Z&format=csv"
+    },
+    "INDO-2025-06-17.csv": {
+      "sha256": "c017c97f8d7161d28d150d512f89979690fc0d90df311b735a9faa3c2a43c81d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-06-17T00:00Z&publishDateTimeTo=2025-06-24T00:00Z&format=csv"
+    },
+    "INDO-2025-06-24.csv": {
+      "sha256": "59cc7af61b983ff0c3666351b490dbd632308c58b85336262cebe5bd8dc5e95f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-06-24T00:00Z&publishDateTimeTo=2025-07-01T00:00Z&format=csv"
+    },
+    "INDO-2025-07-01.csv": {
+      "sha256": "d09ccad39aed2dfc1ea8d327a7094acf50b5f663f1ef75a23d1ec07b5df2d151",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-07-01T00:00Z&publishDateTimeTo=2025-07-08T00:00Z&format=csv"
+    },
+    "INDO-2025-07-08.csv": {
+      "sha256": "30c83dbd8fb668b19a1b565868bd9772ea24b39f4e5fdf615ea6db0174ae6118",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-07-08T00:00Z&publishDateTimeTo=2025-07-15T00:00Z&format=csv"
+    },
+    "INDO-2025-07-15.csv": {
+      "sha256": "68d9e2ba8e21fede0318efdc9759b23c45054f267244db9d4c78891173168710",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-07-15T00:00Z&publishDateTimeTo=2025-07-22T00:00Z&format=csv"
+    },
+    "INDO-2025-07-22.csv": {
+      "sha256": "fef91c957059caae547e3dc91822e2764ef7133b2868e1060ef207971bd7287e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-07-22T00:00Z&publishDateTimeTo=2025-07-29T00:00Z&format=csv"
+    },
+    "INDO-2025-07-29.csv": {
+      "sha256": "1e1a000e86b60dc81e20bbf069bd8992968fb4bb36c8890ea7e58eec31b7c699",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-07-29T00:00Z&publishDateTimeTo=2025-08-05T00:00Z&format=csv"
+    },
+    "INDO-2025-08-05.csv": {
+      "sha256": "0cfd11d25815f88ba49815be644500692957b6e77f3bc4ab3a3fb45a4578d49d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-08-05T00:00Z&publishDateTimeTo=2025-08-12T00:00Z&format=csv"
+    },
+    "INDO-2025-08-12.csv": {
+      "sha256": "6e03e3e4b3cd9f86ae7654c62b01d4c9910459376156a0bd68b65575a23778c7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-08-12T00:00Z&publishDateTimeTo=2025-08-19T00:00Z&format=csv"
+    },
+    "INDO-2025-08-19.csv": {
+      "sha256": "9c4ac45cf1aa8c6f82e0b9f055e7d9f74d901242b47ee4bffb31ee424673e404",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-08-19T00:00Z&publishDateTimeTo=2025-08-26T00:00Z&format=csv"
+    },
+    "INDO-2025-08-26.csv": {
+      "sha256": "596025c59764a77d9edfcead2eb85f89d787e6fec96afdd6f01d7fbc85ea876e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-08-26T00:00Z&publishDateTimeTo=2025-09-02T00:00Z&format=csv"
+    },
+    "INDO-2025-09-02.csv": {
+      "sha256": "18ee2792f03715b4b72c59b750988d17fb4298a1af4ea535088c801cbf8d90e3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-09-02T00:00Z&publishDateTimeTo=2025-09-09T00:00Z&format=csv"
+    },
+    "INDO-2025-09-09.csv": {
+      "sha256": "13cbf497e0990e3864e2c03400990cff11f346eaa35499ef5ed3cfa8c6e8ac31",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-09-09T00:00Z&publishDateTimeTo=2025-09-16T00:00Z&format=csv"
+    },
+    "INDO-2025-09-16.csv": {
+      "sha256": "a7a19ee61f9be1b5bd1b576ba789e26d021a168c87a42e1fd158244e05bd054e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-09-16T00:00Z&publishDateTimeTo=2025-09-23T00:00Z&format=csv"
+    },
+    "INDO-2025-09-23.csv": {
+      "sha256": "4d76d3243bfc6981f5a5d9f2927e233be92f84986e1e145d2d598b486c009574",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-09-23T00:00Z&publishDateTimeTo=2025-09-30T00:00Z&format=csv"
+    },
+    "INDO-2025-09-30.csv": {
+      "sha256": "3723996a76cdbbc03d25a7013f80e5346cee1b42b129337347b1fdf14eaaaaad",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-09-30T00:00Z&publishDateTimeTo=2025-10-07T00:00Z&format=csv"
+    },
+    "INDO-2025-10-07.csv": {
+      "sha256": "6c4c19184240bfb90997ef7e7f714ecea3d7aa39155c919f6f449eeb4fe55e2a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-10-07T00:00Z&publishDateTimeTo=2025-10-14T00:00Z&format=csv"
+    },
+    "INDO-2025-10-14.csv": {
+      "sha256": "06ed31058550082d015968ed0c15f4405bacdf1c212bef0042ff26818b748323",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-10-14T00:00Z&publishDateTimeTo=2025-10-21T00:00Z&format=csv"
+    },
+    "INDO-2025-10-21.csv": {
+      "sha256": "7e7b768312b477ff4abf94a23663d0305c4a5fbeb6e487d21a06abd246a87644",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-10-21T00:00Z&publishDateTimeTo=2025-10-28T00:00Z&format=csv"
+    },
+    "INDO-2025-10-28.csv": {
+      "sha256": "80927465e144d2b0f7b3bdd7b51c4f12802f00a3dd908483cf009887b9274c3a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-10-28T00:00Z&publishDateTimeTo=2025-11-04T00:00Z&format=csv"
+    },
+    "INDO-2025-11-04.csv": {
+      "sha256": "7f1b5d01a7537ae888240e0a8090f920c2b649829fd5e1d231bf0ba52c731660",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-11-04T00:00Z&publishDateTimeTo=2025-11-11T00:00Z&format=csv"
+    },
+    "INDO-2025-11-11.csv": {
+      "sha256": "086525d3a8d865032bbb589ee0b4680064275c8f8028c7f8943d8c78003d122e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-11-11T00:00Z&publishDateTimeTo=2025-11-18T00:00Z&format=csv"
+    },
+    "INDO-2025-11-18.csv": {
+      "sha256": "0e8eb7ae7620c55fd8e0e2437f67950250810e306b5824d599a6f6dfe8e7338e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-11-18T00:00Z&publishDateTimeTo=2025-11-25T00:00Z&format=csv"
+    },
+    "INDO-2025-11-25.csv": {
+      "sha256": "8e3ea4003d2460895cd42be2cbc1ed3c297b53428e1f37183c059ec1933792ad",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-11-25T00:00Z&publishDateTimeTo=2025-12-02T00:00Z&format=csv"
+    },
+    "INDO-2025-12-02.csv": {
+      "sha256": "152b4c9c2f4a024d826076c314024f79199d4c5c159b9f2243ad87a694e814e0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-12-02T00:00Z&publishDateTimeTo=2025-12-09T00:00Z&format=csv"
+    },
+    "INDO-2025-12-09.csv": {
+      "sha256": "62a5ed3b4d407e012476ee989d87c8f79a9a53991f67994e683e48591cce746b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-12-09T00:00Z&publishDateTimeTo=2025-12-16T00:00Z&format=csv"
+    },
+    "INDO-2025-12-16.csv": {
+      "sha256": "c94d0469071881d3fcb3e1aea381205d585ccc4121863908409afb63302d001e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-12-16T00:00Z&publishDateTimeTo=2025-12-23T00:00Z&format=csv"
+    },
+    "INDO-2025-12-23.csv": {
+      "sha256": "9e2c3f6dd95f83a987c9d393d10d57fe4558a7b5aeafd5be9165ed3c3a0ab857",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-12-23T00:00Z&publishDateTimeTo=2025-12-30T00:00Z&format=csv"
+    },
+    "INDO-2025-12-30.csv": {
+      "sha256": "fbf272bb789452d8503e50a98193a8bdf38261f5dcf18025caf629458b4f33ee",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/INDO?publishDateTimeFrom=2025-12-30T00:00Z&publishDateTimeTo=2026-01-06T00:00Z&format=csv"
+    },
+    "NDF-2024-12-31.csv": {
+      "sha256": "9683a9a2c96411dca7066c68646b2405c06bf901324a75297d643727c64a7e8c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2024-12-31T12:00Z&publishDateTimeTo=2024-12-31T22:00Z&format=csv"
+    },
+    "NDF-2025-01-01.csv": {
+      "sha256": "59aa8d309d487aa2bfa02fc0ee3f6aa37b2ab1cc11b558d9d62d6977971835a9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-01T12:00Z&publishDateTimeTo=2025-01-01T22:00Z&format=csv"
+    },
+    "NDF-2025-01-02.csv": {
+      "sha256": "7928165a7941d19e856a31ed61d6e9b3676e6d7419467a1126b8a02edcdf8d21",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-02T12:00Z&publishDateTimeTo=2025-01-02T22:00Z&format=csv"
+    },
+    "NDF-2025-01-03.csv": {
+      "sha256": "6ea975b63a5438a0cae9347b4b00d6ca646595d8eda7f3c68f128594c690ffb7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-03T12:00Z&publishDateTimeTo=2025-01-03T22:00Z&format=csv"
+    },
+    "NDF-2025-01-04.csv": {
+      "sha256": "b4b788b0b34cf95c599195ed059a7bfdec1391cbb43874a03f5ecea53f1720ac",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-04T12:00Z&publishDateTimeTo=2025-01-04T22:00Z&format=csv"
+    },
+    "NDF-2025-01-05.csv": {
+      "sha256": "c96a1e36f954c3b208507d16cd1afaae9449146c735a97ca36407da2f82deac3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-05T12:00Z&publishDateTimeTo=2025-01-05T22:00Z&format=csv"
+    },
+    "NDF-2025-01-06.csv": {
+      "sha256": "5976d65fbf69152d2f3143d501bec0b33992d0affa326167f4cedf19c5dadcd5",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-06T12:00Z&publishDateTimeTo=2025-01-06T22:00Z&format=csv"
+    },
+    "NDF-2025-01-07.csv": {
+      "sha256": "6ed2178f1155efd86ef14a1f488517ec2701e90bb8afa14df44bd80e52ecdf48",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-07T12:00Z&publishDateTimeTo=2025-01-07T22:00Z&format=csv"
+    },
+    "NDF-2025-01-08.csv": {
+      "sha256": "0cff28e873fdfe14ea8f6115f234bc48c1ac14398425b92c4d277ce194ce53b6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-08T12:00Z&publishDateTimeTo=2025-01-08T22:00Z&format=csv"
+    },
+    "NDF-2025-01-09.csv": {
+      "sha256": "570446e8c50b539a19db1160d3179da6ec48b0e5c1ea71ff01ef20aaa8eccc90",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-09T12:00Z&publishDateTimeTo=2025-01-09T22:00Z&format=csv"
+    },
+    "NDF-2025-01-10.csv": {
+      "sha256": "2473ccae80c57c3f5c2614764992543f409f9e769f4ed4b4d90bab43dbb065d6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-10T12:00Z&publishDateTimeTo=2025-01-10T22:00Z&format=csv"
+    },
+    "NDF-2025-01-11.csv": {
+      "sha256": "3a8396b858f976055cf57f47431c1d84a82d56c15e03491b47ad47cb89e98bdd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-11T12:00Z&publishDateTimeTo=2025-01-11T22:00Z&format=csv"
+    },
+    "NDF-2025-01-12.csv": {
+      "sha256": "af53ec5efe1a885b53b4fb5a0db0ded551084da4e2be0116b4077a4082e2a7c9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-12T12:00Z&publishDateTimeTo=2025-01-12T22:00Z&format=csv"
+    },
+    "NDF-2025-01-13.csv": {
+      "sha256": "330a9245c864908814ba0d6c64d66e93c19ce5d939cdff5b839bc0ea69b7076c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-13T12:00Z&publishDateTimeTo=2025-01-13T22:00Z&format=csv"
+    },
+    "NDF-2025-01-14.csv": {
+      "sha256": "989a6af34603574c905a5560491650ac0070d44f5a1134a6afa825465237d6a5",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-14T12:00Z&publishDateTimeTo=2025-01-14T22:00Z&format=csv"
+    },
+    "NDF-2025-01-15.csv": {
+      "sha256": "9fb3eb563301102f297fad27ebe150674f175638bfdacde8d4bf1e23c38597bd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-15T12:00Z&publishDateTimeTo=2025-01-15T22:00Z&format=csv"
+    },
+    "NDF-2025-01-16.csv": {
+      "sha256": "3d6bdbfa98cb5a102a65d2d36b2c731efe0fbdcfe1d703636e047d5bed617e5c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-16T12:00Z&publishDateTimeTo=2025-01-16T22:00Z&format=csv"
+    },
+    "NDF-2025-01-17.csv": {
+      "sha256": "05304ef7faf1ec16f30c665dbbe91be498dcbbff1dced329993c7ee37a6c7489",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-17T12:00Z&publishDateTimeTo=2025-01-17T22:00Z&format=csv"
+    },
+    "NDF-2025-01-18.csv": {
+      "sha256": "4878d717e2b34b70cad8d0501d5a592beedc9e1744e4561f04322d050cdb310a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-18T12:00Z&publishDateTimeTo=2025-01-18T22:00Z&format=csv"
+    },
+    "NDF-2025-01-19.csv": {
+      "sha256": "f2b1a7e3717e4fa61ef698c46d12f43d540155f9a7172b1b9196456621bc127e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-19T12:00Z&publishDateTimeTo=2025-01-19T22:00Z&format=csv"
+    },
+    "NDF-2025-01-20.csv": {
+      "sha256": "ec232b7ee022bc55d496a5ab9dd4f063dd0c853a3b83f966efcc206a22b13477",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-20T12:00Z&publishDateTimeTo=2025-01-20T22:00Z&format=csv"
+    },
+    "NDF-2025-01-21.csv": {
+      "sha256": "26acf0075e90a011cf7e39fc0d73ec1b4f87015fa640cb72dee58eca4e715856",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-21T12:00Z&publishDateTimeTo=2025-01-21T22:00Z&format=csv"
+    },
+    "NDF-2025-01-22.csv": {
+      "sha256": "0d1b47f7840cf25b22a758fd7165a3caa282b998f6d8b51ce85aaeb06ac92ee0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-22T12:00Z&publishDateTimeTo=2025-01-22T22:00Z&format=csv"
+    },
+    "NDF-2025-01-23.csv": {
+      "sha256": "59d6f1deb347ed17d8caddcaa452556ab52ea64ebafff1d2a496e0231dad389b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-23T12:00Z&publishDateTimeTo=2025-01-23T22:00Z&format=csv"
+    },
+    "NDF-2025-01-24.csv": {
+      "sha256": "f9e3ab355993d61f7d7d61600875bfa232b6689a0512c4e93a603d5709639b74",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-24T12:00Z&publishDateTimeTo=2025-01-24T22:00Z&format=csv"
+    },
+    "NDF-2025-01-25.csv": {
+      "sha256": "34742a68b305e67800eabdfd2250365d6686e92c9f1c24e34e1e7922c2190366",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-25T12:00Z&publishDateTimeTo=2025-01-25T22:00Z&format=csv"
+    },
+    "NDF-2025-01-26.csv": {
+      "sha256": "8be4c82747db0d22b0411915cca220f223718714b8aef033c179cb2e8bfefdce",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-26T12:00Z&publishDateTimeTo=2025-01-26T22:00Z&format=csv"
+    },
+    "NDF-2025-01-27.csv": {
+      "sha256": "095986810795109014e3df6a92c29551d42109c79ed41f2cee20dffc6377a534",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-27T12:00Z&publishDateTimeTo=2025-01-27T22:00Z&format=csv"
+    },
+    "NDF-2025-01-28.csv": {
+      "sha256": "941d63b4355c0d194e1884c6dc3f1a2eaa571092d4889948793a2c5accf8b195",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-28T12:00Z&publishDateTimeTo=2025-01-28T22:00Z&format=csv"
+    },
+    "NDF-2025-01-29.csv": {
+      "sha256": "cc1157eac3959da2bea71f4ac1e7dce717b07c0b99ec695b357e3b9909999b40",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-29T12:00Z&publishDateTimeTo=2025-01-29T22:00Z&format=csv"
+    },
+    "NDF-2025-01-30.csv": {
+      "sha256": "41a5714dbdb55a050e25103fb1e16fc45fa5daa2e084de6a99baab7e3f9d1466",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-30T12:00Z&publishDateTimeTo=2025-01-30T22:00Z&format=csv"
+    },
+    "NDF-2025-01-31.csv": {
+      "sha256": "1727bc33e993378645daf006339fcf105ddbc7d952441612969c7dd018783691",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-01-31T12:00Z&publishDateTimeTo=2025-01-31T22:00Z&format=csv"
+    },
+    "NDF-2025-02-01.csv": {
+      "sha256": "fbae44a54f2f0e09fab3022584ccd02140ead8eb840732ec274a711a67b46536",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-01T12:00Z&publishDateTimeTo=2025-02-01T22:00Z&format=csv"
+    },
+    "NDF-2025-02-02.csv": {
+      "sha256": "ce2fc13aa6ddf6c72174a89533d5e5dbb211e7810466c5d0a5ac3cb8832065da",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-02T12:00Z&publishDateTimeTo=2025-02-02T22:00Z&format=csv"
+    },
+    "NDF-2025-02-03.csv": {
+      "sha256": "424879a0e64708f10375c083928abb3765fb57af44ae6894cca8b485ff80e1d4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-03T12:00Z&publishDateTimeTo=2025-02-03T22:00Z&format=csv"
+    },
+    "NDF-2025-02-04.csv": {
+      "sha256": "ac7be6d4798964801c83727443121549012d4cf5bcb11db5acb4d63983de32bd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-04T12:00Z&publishDateTimeTo=2025-02-04T22:00Z&format=csv"
+    },
+    "NDF-2025-02-05.csv": {
+      "sha256": "e50bb0d7931974d76aafd094e139018c1d91af23c8a9b75ba00141fb44251c69",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-05T12:00Z&publishDateTimeTo=2025-02-05T22:00Z&format=csv"
+    },
+    "NDF-2025-02-06.csv": {
+      "sha256": "d454ed4d1c2198bec7f84e61f7eee64079d9cab3b83c2170a0a44a0315a55995",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-06T12:00Z&publishDateTimeTo=2025-02-06T22:00Z&format=csv"
+    },
+    "NDF-2025-02-07.csv": {
+      "sha256": "2ec791f23b5a9dc22255d80e1a12e3535ee4f18d63a38fde9a276f2db9c3645d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-07T12:00Z&publishDateTimeTo=2025-02-07T22:00Z&format=csv"
+    },
+    "NDF-2025-02-08.csv": {
+      "sha256": "4e9e908ffec7df0f294316e686c348c8e58be2c85f4a8c6138e27c283482551e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-08T12:00Z&publishDateTimeTo=2025-02-08T22:00Z&format=csv"
+    },
+    "NDF-2025-02-09.csv": {
+      "sha256": "a4ad0507950d152db18470941c5ffde4de3c4630b816e0a2d6cf291382464cf6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-09T12:00Z&publishDateTimeTo=2025-02-09T22:00Z&format=csv"
+    },
+    "NDF-2025-02-10.csv": {
+      "sha256": "422d15b01d52952b0b0761b94f8f9d0af0d8116f91ba1d6f5c381649e052f604",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-10T12:00Z&publishDateTimeTo=2025-02-10T22:00Z&format=csv"
+    },
+    "NDF-2025-02-11.csv": {
+      "sha256": "7d1cb02be528c22c6257b4bf748b6148fb3291a99651df231188b81bff817995",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-11T12:00Z&publishDateTimeTo=2025-02-11T22:00Z&format=csv"
+    },
+    "NDF-2025-02-12.csv": {
+      "sha256": "411aaf6e64741e1f9ee10d51e19bbe278840a00c8d45c33cb4999f8393f6b82b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-12T12:00Z&publishDateTimeTo=2025-02-12T22:00Z&format=csv"
+    },
+    "NDF-2025-02-13.csv": {
+      "sha256": "cd07cf63da6e4952bc55e1984be890f042962b196b1d7e056939b07619cdcfdd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-13T12:00Z&publishDateTimeTo=2025-02-13T22:00Z&format=csv"
+    },
+    "NDF-2025-02-14.csv": {
+      "sha256": "249641bc1b55032710ada057b75b2cc5690ac526f12fcfadda44c89893e24e82",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-14T12:00Z&publishDateTimeTo=2025-02-14T22:00Z&format=csv"
+    },
+    "NDF-2025-02-15.csv": {
+      "sha256": "1f815f72d11db8766a08f3bc7235a2f068d763fc0d11faf82a896f084a9bbfd0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-15T12:00Z&publishDateTimeTo=2025-02-15T22:00Z&format=csv"
+    },
+    "NDF-2025-02-16.csv": {
+      "sha256": "554e8fb75dca299099e37c1ed7739adf58da3e5a5d932a0492add2222ab3cab7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-16T12:00Z&publishDateTimeTo=2025-02-16T22:00Z&format=csv"
+    },
+    "NDF-2025-02-17.csv": {
+      "sha256": "0b7a8721cf6f954567b19245da9f14561cb61e590ee0c4786240c2407d1e13bf",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-17T12:00Z&publishDateTimeTo=2025-02-17T22:00Z&format=csv"
+    },
+    "NDF-2025-02-18.csv": {
+      "sha256": "bf2c306cb5b19d230237d71bd60202ac2eeefa13f6a5857359d52a62a00ce1be",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-18T12:00Z&publishDateTimeTo=2025-02-18T22:00Z&format=csv"
+    },
+    "NDF-2025-02-19.csv": {
+      "sha256": "ff20fbd2f656962b061fb19996ea2c22ef59e2412df029c0864151b9f9c315ba",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-19T12:00Z&publishDateTimeTo=2025-02-19T22:00Z&format=csv"
+    },
+    "NDF-2025-02-20.csv": {
+      "sha256": "b4d6f25f4b52bba9140c507979f8886e75fde4384f19a8da85f96d1c4ddace7c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-20T12:00Z&publishDateTimeTo=2025-02-20T22:00Z&format=csv"
+    },
+    "NDF-2025-02-21.csv": {
+      "sha256": "112ce9822759f2e680885a3fc4f327215776b1c85d8452f5768357f4b2ed0fa0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-21T12:00Z&publishDateTimeTo=2025-02-21T22:00Z&format=csv"
+    },
+    "NDF-2025-02-22.csv": {
+      "sha256": "6b0538bfd93634c71553ba6f699f15a6e4811cdb25a956eac64a50784a03cab5",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-22T12:00Z&publishDateTimeTo=2025-02-22T22:00Z&format=csv"
+    },
+    "NDF-2025-02-23.csv": {
+      "sha256": "2bd924c801a95c61634aeb6445eae9d171d452db702c43bdafec71f7882aa198",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-23T12:00Z&publishDateTimeTo=2025-02-23T22:00Z&format=csv"
+    },
+    "NDF-2025-02-24.csv": {
+      "sha256": "156b609820074832323a2a46abb8389437d245fb319f64e88156eb9f248503a4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-24T12:00Z&publishDateTimeTo=2025-02-24T22:00Z&format=csv"
+    },
+    "NDF-2025-02-25.csv": {
+      "sha256": "44ac57b7fdec86889ce2ce19ce9e08f8e366aea53548f9b476548c5b85a14788",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-25T12:00Z&publishDateTimeTo=2025-02-25T22:00Z&format=csv"
+    },
+    "NDF-2025-02-26.csv": {
+      "sha256": "37522c09e63c24ee176371e6459c6c9ffcd5bbd89164d98aa543064df261c6be",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-26T12:00Z&publishDateTimeTo=2025-02-26T22:00Z&format=csv"
+    },
+    "NDF-2025-02-27.csv": {
+      "sha256": "8b1385fb45e661c4508532279ca70c43e5ea9326a8a7116953d9a7495772a647",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-27T12:00Z&publishDateTimeTo=2025-02-27T22:00Z&format=csv"
+    },
+    "NDF-2025-02-28.csv": {
+      "sha256": "88506a527bea5cc4db575806cdf5d7d5596d46af4bcfd5df934f620df28d482f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-02-28T12:00Z&publishDateTimeTo=2025-02-28T22:00Z&format=csv"
+    },
+    "NDF-2025-03-01.csv": {
+      "sha256": "cdfd4d8a7c2f68ef926c7fd4f4bfe33c99a0a1d861f55e303399bac793cf00d0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-01T12:00Z&publishDateTimeTo=2025-03-01T22:00Z&format=csv"
+    },
+    "NDF-2025-03-02.csv": {
+      "sha256": "4084d6017b06ebd0dd88e264115e5859eed5ca6c653b931b8b99144273afc8e8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-02T12:00Z&publishDateTimeTo=2025-03-02T22:00Z&format=csv"
+    },
+    "NDF-2025-03-03.csv": {
+      "sha256": "74bc97d6a4c684b6d13785a91aaed69de3986be03ec9ceedbc559efca961e804",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-03T12:00Z&publishDateTimeTo=2025-03-03T22:00Z&format=csv"
+    },
+    "NDF-2025-03-04.csv": {
+      "sha256": "7098886cce0ac45c44b627b706874ba78c9ec00b7f190f8dd3389a57d2ee1fd8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-04T12:00Z&publishDateTimeTo=2025-03-04T22:00Z&format=csv"
+    },
+    "NDF-2025-03-05.csv": {
+      "sha256": "33a34c0d9aa9d2016c6f4d9a9f47588602f5bf720a520af7d29f988aa4a6d597",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-05T12:00Z&publishDateTimeTo=2025-03-05T22:00Z&format=csv"
+    },
+    "NDF-2025-03-06.csv": {
+      "sha256": "df87ba248742ff4319078038b2d517f4215ae4c1ff163843e9ec6da40fa68e95",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-06T12:00Z&publishDateTimeTo=2025-03-06T22:00Z&format=csv"
+    },
+    "NDF-2025-03-07.csv": {
+      "sha256": "0c7654ae2f438e558627151cff523d05298f38f3f6c55e0c4870eb4f9af8db41",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-07T12:00Z&publishDateTimeTo=2025-03-07T22:00Z&format=csv"
+    },
+    "NDF-2025-03-08.csv": {
+      "sha256": "152da7f76e8ba5986c5ed8ecd72eb0edb07128436c633011b09bc35cd065de49",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-08T12:00Z&publishDateTimeTo=2025-03-08T22:00Z&format=csv"
+    },
+    "NDF-2025-03-09.csv": {
+      "sha256": "0264f7d2856f65476387a4c9ec53e9a0d4a79cb778c61a58248494a35a496b40",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-09T12:00Z&publishDateTimeTo=2025-03-09T22:00Z&format=csv"
+    },
+    "NDF-2025-03-10.csv": {
+      "sha256": "6318ab0f4b69630a112a25c6409c3970dac1320b68b5a694bb92d39ef9c87658",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-10T12:00Z&publishDateTimeTo=2025-03-10T22:00Z&format=csv"
+    },
+    "NDF-2025-03-11.csv": {
+      "sha256": "c7f99cde0ba6fd7556caafa7ee61228b32dc008351b05c4cc13125aa0614dd34",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-11T12:00Z&publishDateTimeTo=2025-03-11T22:00Z&format=csv"
+    },
+    "NDF-2025-03-12.csv": {
+      "sha256": "0e91303e39e0e1c8c84cd24b15794ec87d1e6bcd6bc5be03247a44beb1dafc8c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-12T12:00Z&publishDateTimeTo=2025-03-12T22:00Z&format=csv"
+    },
+    "NDF-2025-03-13.csv": {
+      "sha256": "59075c7da067f9cacbacd6d05f7b94d98f820f683bd6f0a28e547ff9a1ca61f6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-13T12:00Z&publishDateTimeTo=2025-03-13T22:00Z&format=csv"
+    },
+    "NDF-2025-03-14.csv": {
+      "sha256": "bc72309b45bccfaefb8973044cad53f635595cbd1ac3821311791c36f1205260",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-14T12:00Z&publishDateTimeTo=2025-03-14T22:00Z&format=csv"
+    },
+    "NDF-2025-03-15.csv": {
+      "sha256": "516f5cc808e22841a7a7f4493eece9a46566a3ec76d82de780d42494462d886e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-15T12:00Z&publishDateTimeTo=2025-03-15T22:00Z&format=csv"
+    },
+    "NDF-2025-03-16.csv": {
+      "sha256": "b9df8c413835a6b5662aa31eaef6504aeb9266cec95beac6c5eccac948fe1f70",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-16T12:00Z&publishDateTimeTo=2025-03-16T22:00Z&format=csv"
+    },
+    "NDF-2025-03-17.csv": {
+      "sha256": "0f69009ecfb7f6eb099e435fb5fb391d24d6ea53611f91b97ffabf6fae685c0a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-17T12:00Z&publishDateTimeTo=2025-03-17T22:00Z&format=csv"
+    },
+    "NDF-2025-03-18.csv": {
+      "sha256": "650664e740be399b6367493b0eb4e9db0b17022ac636a5c64bf8a726313dea7a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-18T12:00Z&publishDateTimeTo=2025-03-18T22:00Z&format=csv"
+    },
+    "NDF-2025-03-19.csv": {
+      "sha256": "36cb8f594e34adb66aeb4241ecedf0b2966403a693588fe226d36f5792a481f6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-19T12:00Z&publishDateTimeTo=2025-03-19T22:00Z&format=csv"
+    },
+    "NDF-2025-03-20.csv": {
+      "sha256": "b43c596cbb68ff533c0ec5535d5c60bec2bceef5279d5295df468d4588cb0b28",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-20T12:00Z&publishDateTimeTo=2025-03-20T22:00Z&format=csv"
+    },
+    "NDF-2025-03-21.csv": {
+      "sha256": "6198cf1d0d00cf2ee6e6c242dd2f4f9fb03a6c09a5050d5ae3d7615572fa0b0f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-21T12:00Z&publishDateTimeTo=2025-03-21T22:00Z&format=csv"
+    },
+    "NDF-2025-03-22.csv": {
+      "sha256": "c873e4ebf7756b09be612a09a3595f0780046537ce175a24e4934c95c439c01f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-22T12:00Z&publishDateTimeTo=2025-03-22T22:00Z&format=csv"
+    },
+    "NDF-2025-03-23.csv": {
+      "sha256": "e16a1b9a78c48bd85e192611aa1c72ad3963e34dd2d7319e5a99cb6375975def",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-23T12:00Z&publishDateTimeTo=2025-03-23T22:00Z&format=csv"
+    },
+    "NDF-2025-03-24.csv": {
+      "sha256": "c3c8445d87200adbe9c8ff265438b76d7ba22d120c48b28ea7da98db6baadb8b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-24T12:00Z&publishDateTimeTo=2025-03-24T22:00Z&format=csv"
+    },
+    "NDF-2025-03-25.csv": {
+      "sha256": "67ce4ca05d403d0ee1fd8de46711fba13e5174528aea4743f1a590c42b43c622",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-25T12:00Z&publishDateTimeTo=2025-03-25T22:00Z&format=csv"
+    },
+    "NDF-2025-03-26.csv": {
+      "sha256": "8bd4330ac9a64e6966814884002d67753ef03733ef34752bbf3cdde09c3454ce",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-26T12:00Z&publishDateTimeTo=2025-03-26T22:00Z&format=csv"
+    },
+    "NDF-2025-03-27.csv": {
+      "sha256": "22fdf388515e991764fdb3aff3641d66c1fcd30ee84eb51eae2f0629a3618521",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-27T12:00Z&publishDateTimeTo=2025-03-27T22:00Z&format=csv"
+    },
+    "NDF-2025-03-28.csv": {
+      "sha256": "d9942cef1ee9d254307eec95319beade0393f20b9a9522f78c6ff112bc58093d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-28T12:00Z&publishDateTimeTo=2025-03-28T22:00Z&format=csv"
+    },
+    "NDF-2025-03-29.csv": {
+      "sha256": "c0cfb75e88302d06f67e28e9793374988e5f3adc648dfb4f1845a04cfa117a58",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-29T12:00Z&publishDateTimeTo=2025-03-29T22:00Z&format=csv"
+    },
+    "NDF-2025-03-30.csv": {
+      "sha256": "a52c8a10105083a63bf3f26ecbe39b7fcc73a564ab6b2973d052872a2549f3fe",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-30T12:00Z&publishDateTimeTo=2025-03-30T22:00Z&format=csv"
+    },
+    "NDF-2025-03-31.csv": {
+      "sha256": "5b66cb1d268341404fdc8462ec58440eda7077f4c3fc8f4acaad49481aa6311f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-03-31T12:00Z&publishDateTimeTo=2025-03-31T22:00Z&format=csv"
+    },
+    "NDF-2025-04-01.csv": {
+      "sha256": "290ac15e09be38ef51f81a60ea13e8ce45f46d4cdc384629d1af2551bc5ada6c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-01T12:00Z&publishDateTimeTo=2025-04-01T22:00Z&format=csv"
+    },
+    "NDF-2025-04-02.csv": {
+      "sha256": "222f53c6702f481da1f50c5dfbf8ad46cd05131a157571050972c52c94fcc008",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-02T12:00Z&publishDateTimeTo=2025-04-02T22:00Z&format=csv"
+    },
+    "NDF-2025-04-03.csv": {
+      "sha256": "3c0aa49363885839cc6ff7d2d5fd07e10bba3b92dc175ab6508d07bcf39c269d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-03T12:00Z&publishDateTimeTo=2025-04-03T22:00Z&format=csv"
+    },
+    "NDF-2025-04-04.csv": {
+      "sha256": "8f221bc3b05483ccf11ed537ad8feee288b7d136a13f24d94be074f58dbc5039",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-04T12:00Z&publishDateTimeTo=2025-04-04T22:00Z&format=csv"
+    },
+    "NDF-2025-04-05.csv": {
+      "sha256": "db4f488ed4300acf3db434dc90957d5afce1328d9fd6fd2a4a0084da91d4501f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-05T12:00Z&publishDateTimeTo=2025-04-05T22:00Z&format=csv"
+    },
+    "NDF-2025-04-06.csv": {
+      "sha256": "7b06976c31a7550645e1a6b98e6f968760f762578fe54edb17f12b9a86c73a44",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-06T12:00Z&publishDateTimeTo=2025-04-06T22:00Z&format=csv"
+    },
+    "NDF-2025-04-07.csv": {
+      "sha256": "39bd56155d267dce2062d72b9a1dd26811cc79906e1accedd436c884b6f06777",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-07T12:00Z&publishDateTimeTo=2025-04-07T22:00Z&format=csv"
+    },
+    "NDF-2025-04-08.csv": {
+      "sha256": "858ac6463e0a2cce9130c53f84c267c1d555bee5946beb2443160703db79ebcb",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-08T12:00Z&publishDateTimeTo=2025-04-08T22:00Z&format=csv"
+    },
+    "NDF-2025-04-09.csv": {
+      "sha256": "b18a74fe5ee0ab13bf411c9df0107949d173bd3b5d1738a6cc0700e7fd6f5e87",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-09T12:00Z&publishDateTimeTo=2025-04-09T22:00Z&format=csv"
+    },
+    "NDF-2025-04-10.csv": {
+      "sha256": "0a081da1413ff76c8281b2a836c17f5381174ef12230414ff124a5c4acb49966",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-10T12:00Z&publishDateTimeTo=2025-04-10T22:00Z&format=csv"
+    },
+    "NDF-2025-04-11.csv": {
+      "sha256": "d8b370f31ba8953c1e4f06ec1d9a9d13277b47f8e9b92763a8ad87f1b5aaa46f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-11T12:00Z&publishDateTimeTo=2025-04-11T22:00Z&format=csv"
+    },
+    "NDF-2025-04-12.csv": {
+      "sha256": "ce7b8a7ac190b54120f2c35632c0578f5b2e62989840dc0171fada4081ad8784",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-12T12:00Z&publishDateTimeTo=2025-04-12T22:00Z&format=csv"
+    },
+    "NDF-2025-04-13.csv": {
+      "sha256": "816824c0f3e4849217b7188379125ed77af223925c149a425ba6caa9fe2e6d5f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-13T12:00Z&publishDateTimeTo=2025-04-13T22:00Z&format=csv"
+    },
+    "NDF-2025-04-14.csv": {
+      "sha256": "d21985376c0128101f51871bba2b48b9dbeda753b2e14ca9a6b726eb87112cd2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-14T12:00Z&publishDateTimeTo=2025-04-14T22:00Z&format=csv"
+    },
+    "NDF-2025-04-15.csv": {
+      "sha256": "e7c7fb52ee93c92de88df4703141a694d381822428d9810892c0f138bf4222eb",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-15T12:00Z&publishDateTimeTo=2025-04-15T22:00Z&format=csv"
+    },
+    "NDF-2025-04-16.csv": {
+      "sha256": "737870d86214d63d63579d59c0203740c79ec84a3abdf62cc400e11fae379968",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-16T12:00Z&publishDateTimeTo=2025-04-16T22:00Z&format=csv"
+    },
+    "NDF-2025-04-17.csv": {
+      "sha256": "b9aef670da6cfe5c4f76bdf79af4619292d9eab9b2713be58892af35b7ee7832",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-17T12:00Z&publishDateTimeTo=2025-04-17T22:00Z&format=csv"
+    },
+    "NDF-2025-04-18.csv": {
+      "sha256": "a68be33ad17dfb9c524ac058a125d2731f6296ffd66ecd327def7bb9614fdd72",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-18T12:00Z&publishDateTimeTo=2025-04-18T22:00Z&format=csv"
+    },
+    "NDF-2025-04-19.csv": {
+      "sha256": "59f0e42afbd00a2ea0f241cf27eeb96969e5348fb0802ef4c802af812ea2f489",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-19T12:00Z&publishDateTimeTo=2025-04-19T22:00Z&format=csv"
+    },
+    "NDF-2025-04-20.csv": {
+      "sha256": "4c96f9b9986c3a67da29c652a52286441a363fe987b27a8bdb8fd03acb74e136",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-20T12:00Z&publishDateTimeTo=2025-04-20T22:00Z&format=csv"
+    },
+    "NDF-2025-04-21.csv": {
+      "sha256": "a29a31faf0717c097b891c8471edc6ae0f6e9e2c244ddcdd4e61a337aa2fa15f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-21T12:00Z&publishDateTimeTo=2025-04-21T22:00Z&format=csv"
+    },
+    "NDF-2025-04-22.csv": {
+      "sha256": "98bc62adf0ede3eb85c8604f1ee3ed079378dbc6e8b6e6fcab4afcefab6f534a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-22T12:00Z&publishDateTimeTo=2025-04-22T22:00Z&format=csv"
+    },
+    "NDF-2025-04-23.csv": {
+      "sha256": "d6eec16dc9e71518be88a736ee8a6912771bcd095b48c63307d1c026bbd34433",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-23T12:00Z&publishDateTimeTo=2025-04-23T22:00Z&format=csv"
+    },
+    "NDF-2025-04-24.csv": {
+      "sha256": "9ae7e9ae69cd2502894199d8e50ab1f64b0f200d6b4faa6fad89af711ade12e7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-24T12:00Z&publishDateTimeTo=2025-04-24T22:00Z&format=csv"
+    },
+    "NDF-2025-04-25.csv": {
+      "sha256": "e6415c1c85c16ddc0ca899ae29f7ae4f78c3e26fd5ea930759804ef826988fc0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-25T12:00Z&publishDateTimeTo=2025-04-25T22:00Z&format=csv"
+    },
+    "NDF-2025-04-26.csv": {
+      "sha256": "fbe7c0448f2afcdac6dcc597bb0cffd31b43a4d5f65d533d0914b09613c260b2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-26T12:00Z&publishDateTimeTo=2025-04-26T22:00Z&format=csv"
+    },
+    "NDF-2025-04-27.csv": {
+      "sha256": "35df4612c99ea601d6fb05cd192307b7114dfd499b0fa42827aaa32511fd110b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-27T12:00Z&publishDateTimeTo=2025-04-27T22:00Z&format=csv"
+    },
+    "NDF-2025-04-28.csv": {
+      "sha256": "c88b599303f5f563cee32f3206475432cb8875b3d13a4b05f3e533ea4d2ab501",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-28T12:00Z&publishDateTimeTo=2025-04-28T22:00Z&format=csv"
+    },
+    "NDF-2025-04-29.csv": {
+      "sha256": "2962302dc54ac71d66acefd6d34458631d9998a225c9f8956e27f738d0d79675",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-29T12:00Z&publishDateTimeTo=2025-04-29T22:00Z&format=csv"
+    },
+    "NDF-2025-04-30.csv": {
+      "sha256": "3595f74e6d8e9bf488989803105a43bfeed1b038264aef941aa27f90f610b09d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-04-30T12:00Z&publishDateTimeTo=2025-04-30T22:00Z&format=csv"
+    },
+    "NDF-2025-05-01.csv": {
+      "sha256": "065982b53ee62f666373ca751fe84b8ca69f613058ac8e27b4a53d4ae3170ec4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-01T12:00Z&publishDateTimeTo=2025-05-01T22:00Z&format=csv"
+    },
+    "NDF-2025-05-02.csv": {
+      "sha256": "7d0ad7756322df00e303c4893ac9fd9e208ce1b07ce3e5dfbecdfc91ebb5c177",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-02T12:00Z&publishDateTimeTo=2025-05-02T22:00Z&format=csv"
+    },
+    "NDF-2025-05-03.csv": {
+      "sha256": "42e2368d429ef1ca92a77e2ae674c57a237ea335e22c951df47b6910cc8217f3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-03T12:00Z&publishDateTimeTo=2025-05-03T22:00Z&format=csv"
+    },
+    "NDF-2025-05-04.csv": {
+      "sha256": "6e806d2f43dd8b122b41cc9c7df9111733d2f1b50a9b01a2e0799c8f4a4015d5",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-04T12:00Z&publishDateTimeTo=2025-05-04T22:00Z&format=csv"
+    },
+    "NDF-2025-05-05.csv": {
+      "sha256": "bfb24886685f43d1d9b1a63e631626148e1923946c8ec325e7947310ea709c69",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-05T12:00Z&publishDateTimeTo=2025-05-05T22:00Z&format=csv"
+    },
+    "NDF-2025-05-06.csv": {
+      "sha256": "b07d1a5ed9bf96017ef6b4d34a9c2e85622f55b884665b7846602945279108c2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-06T12:00Z&publishDateTimeTo=2025-05-06T22:00Z&format=csv"
+    },
+    "NDF-2025-05-07.csv": {
+      "sha256": "722071a9c0fc90e1baef5d2d85d2856d9e83d36c4672f573ba6771bb18783914",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-07T12:00Z&publishDateTimeTo=2025-05-07T22:00Z&format=csv"
+    },
+    "NDF-2025-05-08.csv": {
+      "sha256": "253a378c5e67cb1cf1bf414a9b176579e1eb096f25c6023c5d3c9880becf8d9a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-08T12:00Z&publishDateTimeTo=2025-05-08T22:00Z&format=csv"
+    },
+    "NDF-2025-05-09.csv": {
+      "sha256": "1664348fdbc17d3e3d78d7bdeb86b887f8329b07b81b328faa1d81d85710d550",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-09T12:00Z&publishDateTimeTo=2025-05-09T22:00Z&format=csv"
+    },
+    "NDF-2025-05-10.csv": {
+      "sha256": "92f0f2f74d11cc59f63bf4cb71708175ab3dd0e53c66024f8222541afe6122a1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-10T12:00Z&publishDateTimeTo=2025-05-10T22:00Z&format=csv"
+    },
+    "NDF-2025-05-11.csv": {
+      "sha256": "49482a4aa4eff82cb36f4028ec7794138a2e5f26d708d6a6d5c38773feeceea8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-11T12:00Z&publishDateTimeTo=2025-05-11T22:00Z&format=csv"
+    },
+    "NDF-2025-05-12.csv": {
+      "sha256": "84be543d45f06c85fd7cf828972966b6674168275ac548c613a67f67ea3cf2c7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-12T12:00Z&publishDateTimeTo=2025-05-12T22:00Z&format=csv"
+    },
+    "NDF-2025-05-13.csv": {
+      "sha256": "94a43975d32c725603e5df01e1ac80b1560367fb54e632896a06eb0e5447aac5",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-13T12:00Z&publishDateTimeTo=2025-05-13T22:00Z&format=csv"
+    },
+    "NDF-2025-05-14.csv": {
+      "sha256": "8eb9b2f54a57a6c682cce541f9632977eb64e82b7a00810de7aa33db98c76f68",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-14T12:00Z&publishDateTimeTo=2025-05-14T22:00Z&format=csv"
+    },
+    "NDF-2025-05-15.csv": {
+      "sha256": "d27f599f79b6d22e3d935918a2551d21f91f6e5d4c772c6485506b227e1631b7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-15T12:00Z&publishDateTimeTo=2025-05-15T22:00Z&format=csv"
+    },
+    "NDF-2025-05-16.csv": {
+      "sha256": "c019c758155d270d323e9da5b45596685c53bb85ecd98325630ea7037d651e37",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-16T12:00Z&publishDateTimeTo=2025-05-16T22:00Z&format=csv"
+    },
+    "NDF-2025-05-17.csv": {
+      "sha256": "8f5a4c2d538b6a1f17e3c56ca32008da282600797c2be9a8618c95bd5f84d5e8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-17T12:00Z&publishDateTimeTo=2025-05-17T22:00Z&format=csv"
+    },
+    "NDF-2025-05-18.csv": {
+      "sha256": "3a3a5a249b514b6641b1a3cf9bb0d4d31474fb376f958d6d340c0efcca605020",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-18T12:00Z&publishDateTimeTo=2025-05-18T22:00Z&format=csv"
+    },
+    "NDF-2025-05-19.csv": {
+      "sha256": "d08a3a44d335e7d64822d50fe8e148d8ca338a3ebde82cb1d2d24a455f9e9b1f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-19T12:00Z&publishDateTimeTo=2025-05-19T22:00Z&format=csv"
+    },
+    "NDF-2025-05-20.csv": {
+      "sha256": "ca0f787634af2a87301baf13b553636bf8a8d24749254eb36c4bbc447dac3d80",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-20T12:00Z&publishDateTimeTo=2025-05-20T22:00Z&format=csv"
+    },
+    "NDF-2025-05-21.csv": {
+      "sha256": "1ca6cf8ea55c3e7eda7be52be2fe7cbf081161c44efb12cdc540110f606b2703",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-21T12:00Z&publishDateTimeTo=2025-05-21T22:00Z&format=csv"
+    },
+    "NDF-2025-05-22.csv": {
+      "sha256": "835b4458d82eeb04705d249de66710846e625c9d4e72e0e82a863638f3cfd75e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-22T12:00Z&publishDateTimeTo=2025-05-22T22:00Z&format=csv"
+    },
+    "NDF-2025-05-23.csv": {
+      "sha256": "8f561fada91f2f0543080bc1547a9c5fb5bb8827ae21823c7c4759a5ffd548b2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-23T12:00Z&publishDateTimeTo=2025-05-23T22:00Z&format=csv"
+    },
+    "NDF-2025-05-24.csv": {
+      "sha256": "8d73d62226651073f57c36e04e5a8c83355dfa6980d0bb1733dde6ab5c7b18f2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-24T12:00Z&publishDateTimeTo=2025-05-24T22:00Z&format=csv"
+    },
+    "NDF-2025-05-25.csv": {
+      "sha256": "69c63fc117dca5ab01062ee5f19fc17a3ab6e9de714222c35eb6ce0a85b10466",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-25T12:00Z&publishDateTimeTo=2025-05-25T22:00Z&format=csv"
+    },
+    "NDF-2025-05-26.csv": {
+      "sha256": "ae0f73a407e328f201ff730cde7aef6cc3563baa2a7af28620d0851c34d0a1ff",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-26T12:00Z&publishDateTimeTo=2025-05-26T22:00Z&format=csv"
+    },
+    "NDF-2025-05-27.csv": {
+      "sha256": "291c4d03a2dbab8810378904e45a3ddcbad524f34cb3e0ab858f52a937be0890",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-27T12:00Z&publishDateTimeTo=2025-05-27T22:00Z&format=csv"
+    },
+    "NDF-2025-05-28.csv": {
+      "sha256": "495dda96cd3f74f1ecf71106944a0461b3eed19c9b194aa1984192922900876e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-28T12:00Z&publishDateTimeTo=2025-05-28T22:00Z&format=csv"
+    },
+    "NDF-2025-05-29.csv": {
+      "sha256": "dab9cdb7c2eb922e1e41464d1790c0145122aae8e5ab2b8351fd2a0ba6fafa1b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-29T12:00Z&publishDateTimeTo=2025-05-29T22:00Z&format=csv"
+    },
+    "NDF-2025-05-30.csv": {
+      "sha256": "ad7d05c79d2c79641c135e964d791860702114ea845270ba0b40dd96bcdbd2d4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-30T12:00Z&publishDateTimeTo=2025-05-30T22:00Z&format=csv"
+    },
+    "NDF-2025-05-31.csv": {
+      "sha256": "82d091172f6eadf18e6a029e923bf8b46caf060be816bc622e53a19cbceae90c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-05-31T12:00Z&publishDateTimeTo=2025-05-31T22:00Z&format=csv"
+    },
+    "NDF-2025-06-01.csv": {
+      "sha256": "bc3ad15681d24222f59652cb2a2bfb9152840495b26b24cac9111ea8f7764262",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-01T12:00Z&publishDateTimeTo=2025-06-01T22:00Z&format=csv"
+    },
+    "NDF-2025-06-02.csv": {
+      "sha256": "8e8407aa5debe2306864a5fa63847396c6c417f33bb6bb9762bcbb881d8b403f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-02T12:00Z&publishDateTimeTo=2025-06-02T22:00Z&format=csv"
+    },
+    "NDF-2025-06-03.csv": {
+      "sha256": "247a937969e07021cf691eba6f6289e19b2175c6925346a4d44472a671595939",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-03T12:00Z&publishDateTimeTo=2025-06-03T22:00Z&format=csv"
+    },
+    "NDF-2025-06-04.csv": {
+      "sha256": "7cad3137a2e22c2bc8db9c040f914792e164c05479b7eb7d9f1ef482e594a1e7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-04T12:00Z&publishDateTimeTo=2025-06-04T22:00Z&format=csv"
+    },
+    "NDF-2025-06-05.csv": {
+      "sha256": "ea41f81ef52832d43f117ec4129cc42ac6cbbf39ec6cc24238d755d33309189f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-05T12:00Z&publishDateTimeTo=2025-06-05T22:00Z&format=csv"
+    },
+    "NDF-2025-06-06.csv": {
+      "sha256": "f3e0f9fc3b999c9942ef86831938853c50f8f0696e4eeca6ca664cc698138adf",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-06T12:00Z&publishDateTimeTo=2025-06-06T22:00Z&format=csv"
+    },
+    "NDF-2025-06-07.csv": {
+      "sha256": "b21dbd4ec0129fd73852fbdf7336c5810c07ad74f42dfa61b6c9f1068cbd82cf",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-07T12:00Z&publishDateTimeTo=2025-06-07T22:00Z&format=csv"
+    },
+    "NDF-2025-06-08.csv": {
+      "sha256": "7857fe044f32bbada2976ddbb72d68fcf2aaf7a98b5e896f5160ebcfd944adc2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-08T12:00Z&publishDateTimeTo=2025-06-08T22:00Z&format=csv"
+    },
+    "NDF-2025-06-09.csv": {
+      "sha256": "5359ff70aa2d64e86e424f7b29c6d35536b0ace138a93d0c1eb7e487536a0209",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-09T12:00Z&publishDateTimeTo=2025-06-09T22:00Z&format=csv"
+    },
+    "NDF-2025-06-10.csv": {
+      "sha256": "5304d7389bddcd805b50e133e0ee1c32ba7f339cd855c5ce0420e5cca428d0c1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-10T12:00Z&publishDateTimeTo=2025-06-10T22:00Z&format=csv"
+    },
+    "NDF-2025-06-11.csv": {
+      "sha256": "e3428d5d18dfaa84a038362cc1cf10e1fffca14b137dc6d0f76d4d22800ec3cc",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-11T12:00Z&publishDateTimeTo=2025-06-11T22:00Z&format=csv"
+    },
+    "NDF-2025-06-12.csv": {
+      "sha256": "df6bd49693f6142fc64a353bdc9231390edeabe4ca43082892aef2f1ab4ecab3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-12T12:00Z&publishDateTimeTo=2025-06-12T22:00Z&format=csv"
+    },
+    "NDF-2025-06-13.csv": {
+      "sha256": "0791624b692b54f2814ffa585b524540090471f4840f2ab5b01e7ef6cc8b9245",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-13T12:00Z&publishDateTimeTo=2025-06-13T22:00Z&format=csv"
+    },
+    "NDF-2025-06-14.csv": {
+      "sha256": "bfd099207cb5ae2cc12fbf8492dda4fe7b68eca32657fb71b612c2157ad47052",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-14T12:00Z&publishDateTimeTo=2025-06-14T22:00Z&format=csv"
+    },
+    "NDF-2025-06-15.csv": {
+      "sha256": "409bd8fe56a736f79529cf0876cf712a5700f16bf796763f85f7dd6d165edf24",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-15T12:00Z&publishDateTimeTo=2025-06-15T22:00Z&format=csv"
+    },
+    "NDF-2025-06-16.csv": {
+      "sha256": "4dd2b5c511a014c0e8284d51465b634bd6db5c7b9d7a95f6ab30b8e57b4aeee4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-16T12:00Z&publishDateTimeTo=2025-06-16T22:00Z&format=csv"
+    },
+    "NDF-2025-06-17.csv": {
+      "sha256": "1fd2885530cf8f46985bda47c08933527cea6ed7e97ffed55ad1a2e5286bfdbd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-17T12:00Z&publishDateTimeTo=2025-06-17T22:00Z&format=csv"
+    },
+    "NDF-2025-06-18.csv": {
+      "sha256": "0d47bac9c28f64f44ef3fce3f23381b69139434e994015044c01772538d09e57",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-18T12:00Z&publishDateTimeTo=2025-06-18T22:00Z&format=csv"
+    },
+    "NDF-2025-06-19.csv": {
+      "sha256": "cd6738b75bf0db51e642af45bc4402fff4a6a3f734d72078d49177f5120e04ca",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-19T12:00Z&publishDateTimeTo=2025-06-19T22:00Z&format=csv"
+    },
+    "NDF-2025-06-20.csv": {
+      "sha256": "c2ac37c55b6a76b52cf77652f47047e71ba1eb122b9b136c6a94ff201d451326",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-20T12:00Z&publishDateTimeTo=2025-06-20T22:00Z&format=csv"
+    },
+    "NDF-2025-06-21.csv": {
+      "sha256": "f593b6bcfa4e216140550a5fa7343099701bfc53b1c33b7c9d3557e54d01797b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-21T12:00Z&publishDateTimeTo=2025-06-21T22:00Z&format=csv"
+    },
+    "NDF-2025-06-22.csv": {
+      "sha256": "4c616c9cd70a5b2a71673084efd9a9cfbee7e755af6484fa91fd71ceef38cb25",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-22T12:00Z&publishDateTimeTo=2025-06-22T22:00Z&format=csv"
+    },
+    "NDF-2025-06-23.csv": {
+      "sha256": "9efec817b6993ea2f44d867c7253356fff1c8bfcf523be4bea46bf19f16044cf",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-23T12:00Z&publishDateTimeTo=2025-06-23T22:00Z&format=csv"
+    },
+    "NDF-2025-06-24.csv": {
+      "sha256": "d16112164cacceda7abb69a4b9c7fa475e0551d3d98d586da509de262e6875ca",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-24T12:00Z&publishDateTimeTo=2025-06-24T22:00Z&format=csv"
+    },
+    "NDF-2025-06-25.csv": {
+      "sha256": "8e58288c1b716f9ea605a6236744fa248700f7898ca3e24c7d053cd0faf024d4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-25T12:00Z&publishDateTimeTo=2025-06-25T22:00Z&format=csv"
+    },
+    "NDF-2025-06-26.csv": {
+      "sha256": "3fef7e7547a052e902d3bf5c278375f6c2f40a9644aca7c2b8dd103bea1a5d1f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-26T12:00Z&publishDateTimeTo=2025-06-26T22:00Z&format=csv"
+    },
+    "NDF-2025-06-27.csv": {
+      "sha256": "29fa69fe8cf55f31760f7825d2fa8ab157b9520b4e8befceadbcbb76064e344b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-27T12:00Z&publishDateTimeTo=2025-06-27T22:00Z&format=csv"
+    },
+    "NDF-2025-06-28.csv": {
+      "sha256": "92c5c0ece72575635c11c18f591f299b8344b9b83ac7cc5c9d27e6cf1ec07f3f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-28T12:00Z&publishDateTimeTo=2025-06-28T22:00Z&format=csv"
+    },
+    "NDF-2025-06-29.csv": {
+      "sha256": "d255767313ae75ea787c79118315209efd9ddf65666f64ef2910ccbacc6ce454",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-29T12:00Z&publishDateTimeTo=2025-06-29T22:00Z&format=csv"
+    },
+    "NDF-2025-06-30.csv": {
+      "sha256": "d89dce3b57e271dd6e0644ee2b27ce22a784ca9569e62103afc1cedde5c823d7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-06-30T12:00Z&publishDateTimeTo=2025-06-30T22:00Z&format=csv"
+    },
+    "NDF-2025-07-01.csv": {
+      "sha256": "5d2941ad640109196cf2c91695b12ea7db5be4867ca2258aadb03f7a9a0599ae",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-01T12:00Z&publishDateTimeTo=2025-07-01T22:00Z&format=csv"
+    },
+    "NDF-2025-07-02.csv": {
+      "sha256": "5a1949dd7fd0331b4923d4cb565ed4a70cf7b79206df76e8578f64c019194fe9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-02T12:00Z&publishDateTimeTo=2025-07-02T22:00Z&format=csv"
+    },
+    "NDF-2025-07-03.csv": {
+      "sha256": "79d805e3738ea1a84b780e3b5d23e547ea2d29ea9f51e4ed8120c519b99294e4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-03T12:00Z&publishDateTimeTo=2025-07-03T22:00Z&format=csv"
+    },
+    "NDF-2025-07-04.csv": {
+      "sha256": "fde163c3dc507cc7fa7e8d4a89f0fc94e4fcf656736ad2418cb79eb0eb0a68e2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-04T12:00Z&publishDateTimeTo=2025-07-04T22:00Z&format=csv"
+    },
+    "NDF-2025-07-05.csv": {
+      "sha256": "987ef8dc0fb0dc9544991daf61da261d486a6c75de41423fd6e5d57a78a8fc46",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-05T12:00Z&publishDateTimeTo=2025-07-05T22:00Z&format=csv"
+    },
+    "NDF-2025-07-06.csv": {
+      "sha256": "7c9a2dc7ab0a99df4f64b9240e37904993fac53e69e466a50bc624e30dfd4620",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-06T12:00Z&publishDateTimeTo=2025-07-06T22:00Z&format=csv"
+    },
+    "NDF-2025-07-07.csv": {
+      "sha256": "2339e7873bf1fd1fbe9d0e7c75de3836a0dc55980719dce4db0d0c5a698096d0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-07T12:00Z&publishDateTimeTo=2025-07-07T22:00Z&format=csv"
+    },
+    "NDF-2025-07-08.csv": {
+      "sha256": "f375d77c0401fd6615e634fa5157d2357181a0fe0a17698255e88bdc6d03078a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-08T12:00Z&publishDateTimeTo=2025-07-08T22:00Z&format=csv"
+    },
+    "NDF-2025-07-09.csv": {
+      "sha256": "43e3fc6bb6b30bed6cf4d772c642c1cfdfa97061ca528e1741720929912d943c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-09T12:00Z&publishDateTimeTo=2025-07-09T22:00Z&format=csv"
+    },
+    "NDF-2025-07-10.csv": {
+      "sha256": "25b4a58f00d0174d9d8e624f28f6995ef22631ecf08de3d069f4b466a5016593",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-10T12:00Z&publishDateTimeTo=2025-07-10T22:00Z&format=csv"
+    },
+    "NDF-2025-07-11.csv": {
+      "sha256": "003e90a4f2e04c4dd8216c8c9211e0ae9bb912c4d36def09e6aeda112c8a70ea",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-11T12:00Z&publishDateTimeTo=2025-07-11T22:00Z&format=csv"
+    },
+    "NDF-2025-07-12.csv": {
+      "sha256": "4169f29326771d0b901f9cf173fa2b23011e4f73f536b5fd677970d533e428c1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-12T12:00Z&publishDateTimeTo=2025-07-12T22:00Z&format=csv"
+    },
+    "NDF-2025-07-13.csv": {
+      "sha256": "b83a2bebecfa27e740b17eaf66ae876d6c43d8ff54dd01b2dcd148732855d31c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-13T12:00Z&publishDateTimeTo=2025-07-13T22:00Z&format=csv"
+    },
+    "NDF-2025-07-14.csv": {
+      "sha256": "255ca49a994dd903ea2647f3500e3b4a290cdfaf9bac6231b633c3db5f213ca3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-14T12:00Z&publishDateTimeTo=2025-07-14T22:00Z&format=csv"
+    },
+    "NDF-2025-07-15.csv": {
+      "sha256": "df3330738ddcf0cd6463cc490ce8d2ee341a1b5b29b797df31d5170623cac761",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-15T12:00Z&publishDateTimeTo=2025-07-15T22:00Z&format=csv"
+    },
+    "NDF-2025-07-16.csv": {
+      "sha256": "83b381edf0bf0594703d0c783e4e4d5aa8bb5a9d1353cb47175286d63e649160",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-16T12:00Z&publishDateTimeTo=2025-07-16T22:00Z&format=csv"
+    },
+    "NDF-2025-07-17.csv": {
+      "sha256": "d452355a4ba9514e340c9fc8eb5e75d12df75752ae33bbc912855b7f9b396e18",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-17T12:00Z&publishDateTimeTo=2025-07-17T22:00Z&format=csv"
+    },
+    "NDF-2025-07-18.csv": {
+      "sha256": "27c2b2e20cfb4d03e68636d6f251f2c9e3eeb7cbc5b5396c63974b40eb6119e7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-18T12:00Z&publishDateTimeTo=2025-07-18T22:00Z&format=csv"
+    },
+    "NDF-2025-07-19.csv": {
+      "sha256": "470e5bea2929bf3e144485f1927e1664783b4a8773dce79d53d513ac131f5f5f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-19T12:00Z&publishDateTimeTo=2025-07-19T22:00Z&format=csv"
+    },
+    "NDF-2025-07-20.csv": {
+      "sha256": "594c7205b037404d1c9d105d43b2cd7d47b90396c37194bbee52af8b0b657452",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-20T12:00Z&publishDateTimeTo=2025-07-20T22:00Z&format=csv"
+    },
+    "NDF-2025-07-21.csv": {
+      "sha256": "cf960c53f9131eed8f01e4f58401c17dc19d92a24d7f943c0b3c6bedcd8cacca",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-21T12:00Z&publishDateTimeTo=2025-07-21T22:00Z&format=csv"
+    },
+    "NDF-2025-07-22.csv": {
+      "sha256": "244cfb10b661bce63c768a183bf18805af7c129351fef5ea7b663ad27895bba1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-22T12:00Z&publishDateTimeTo=2025-07-22T22:00Z&format=csv"
+    },
+    "NDF-2025-07-23.csv": {
+      "sha256": "4c82200252864aaa9f4618da587724d0ecfa3af1fd26963f49651849bc17d4a2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-23T12:00Z&publishDateTimeTo=2025-07-23T22:00Z&format=csv"
+    },
+    "NDF-2025-07-24.csv": {
+      "sha256": "5fd4b3e7dc87810a158788e6afcb672e6b7de4de7a877c6cca282186a6e8373e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-24T12:00Z&publishDateTimeTo=2025-07-24T22:00Z&format=csv"
+    },
+    "NDF-2025-07-25.csv": {
+      "sha256": "72fa8e6ab2b904f27fcd7b4c93f4580e5b36f7820bfbec81a1609135162c7177",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-25T12:00Z&publishDateTimeTo=2025-07-25T22:00Z&format=csv"
+    },
+    "NDF-2025-07-26.csv": {
+      "sha256": "c0522d06cd771a511522a8fae1216e470101c0cae7565da6390ea6673e36df93",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-26T12:00Z&publishDateTimeTo=2025-07-26T22:00Z&format=csv"
+    },
+    "NDF-2025-07-27.csv": {
+      "sha256": "d47610cc9343ef41fb315c46b323024b0fa883210b97c5ee615eb6c0d12072da",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-27T12:00Z&publishDateTimeTo=2025-07-27T22:00Z&format=csv"
+    },
+    "NDF-2025-07-28.csv": {
+      "sha256": "2ce2e412285c919636dff2b456e723d6ac1c9f3ece3c05b12aab7319487c4287",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-28T12:00Z&publishDateTimeTo=2025-07-28T22:00Z&format=csv"
+    },
+    "NDF-2025-07-29.csv": {
+      "sha256": "157695c548591ebf1dd7b177f355dd8b55955bd3a4f9c6b90216d50a2f358a37",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-29T12:00Z&publishDateTimeTo=2025-07-29T22:00Z&format=csv"
+    },
+    "NDF-2025-07-30.csv": {
+      "sha256": "6ef226e9a6dbb4d0d20af806db1fffa182f05cfde4a2a8e15503c208f76a1916",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-30T12:00Z&publishDateTimeTo=2025-07-30T22:00Z&format=csv"
+    },
+    "NDF-2025-07-31.csv": {
+      "sha256": "1ace933c6d7947c2745d7232c91079f0b1237971da1641d5f0fed8bc405eeae0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-07-31T12:00Z&publishDateTimeTo=2025-07-31T22:00Z&format=csv"
+    },
+    "NDF-2025-08-01.csv": {
+      "sha256": "2b5aec0ecbf981bf26e35ebd518758005499002d032ea16b464819b179f456f1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-01T12:00Z&publishDateTimeTo=2025-08-01T22:00Z&format=csv"
+    },
+    "NDF-2025-08-02.csv": {
+      "sha256": "eda9a25773c76cc8e9c5f8fec7adb6826cc2f75df47f9f3a93fcc6233e1f45f3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-02T12:00Z&publishDateTimeTo=2025-08-02T22:00Z&format=csv"
+    },
+    "NDF-2025-08-03.csv": {
+      "sha256": "b16744bb3869324fd809c9e924865e457696d0a8c403a484401c7a7be7160853",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-03T12:00Z&publishDateTimeTo=2025-08-03T22:00Z&format=csv"
+    },
+    "NDF-2025-08-04.csv": {
+      "sha256": "bb5b8450b5fde598faa98134b5aca94b6ef7f04e49d5d8eef9657710770f9acd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-04T12:00Z&publishDateTimeTo=2025-08-04T22:00Z&format=csv"
+    },
+    "NDF-2025-08-05.csv": {
+      "sha256": "2f4a11dc7dffb39adf2dcc6ce01cb4481cc2e983a97636e1a66f8559bb7277ab",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-05T12:00Z&publishDateTimeTo=2025-08-05T22:00Z&format=csv"
+    },
+    "NDF-2025-08-06.csv": {
+      "sha256": "a2839c3032156626e5849ba8fdf00e31357d7c5da5da827ead5e2d564b7e3d85",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-06T12:00Z&publishDateTimeTo=2025-08-06T22:00Z&format=csv"
+    },
+    "NDF-2025-08-07.csv": {
+      "sha256": "1ed26d845f006269dd23362902fc78299473921da087ed55fbf3fdb40432fc8a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-07T12:00Z&publishDateTimeTo=2025-08-07T22:00Z&format=csv"
+    },
+    "NDF-2025-08-08.csv": {
+      "sha256": "74989e7f46a5ac49b349c421f0f3dd07bf1d5f6b607cb4596fea2a285ea48c3d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-08T12:00Z&publishDateTimeTo=2025-08-08T22:00Z&format=csv"
+    },
+    "NDF-2025-08-09.csv": {
+      "sha256": "f398d89f43fada637b2457f3b2bd679dcd963cd9ce3babfdac55912c938aa49f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-09T12:00Z&publishDateTimeTo=2025-08-09T22:00Z&format=csv"
+    },
+    "NDF-2025-08-10.csv": {
+      "sha256": "716dcb2f188bbc5f643796716ef3a4f80665fc38adddcafc36cdf7edaef7f259",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-10T12:00Z&publishDateTimeTo=2025-08-10T22:00Z&format=csv"
+    },
+    "NDF-2025-08-11.csv": {
+      "sha256": "7665f6da2b879c2688746b76387f4309564bec9c984e04559fe70501d8437b2b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-11T12:00Z&publishDateTimeTo=2025-08-11T22:00Z&format=csv"
+    },
+    "NDF-2025-08-12.csv": {
+      "sha256": "3a77a831b3b6841761242ef15f03139e55abf306f8ecad3907b366c33cb9b794",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-12T12:00Z&publishDateTimeTo=2025-08-12T22:00Z&format=csv"
+    },
+    "NDF-2025-08-13.csv": {
+      "sha256": "7195a21af32848fcbe9de6f1745eb42ab754cfee491aa5d3e630a9d7c3916ff8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-13T12:00Z&publishDateTimeTo=2025-08-13T22:00Z&format=csv"
+    },
+    "NDF-2025-08-14.csv": {
+      "sha256": "9e0a3015232059c79df1e20a6f13568ba7d325961634dd13c9a17c7cab732419",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-14T12:00Z&publishDateTimeTo=2025-08-14T22:00Z&format=csv"
+    },
+    "NDF-2025-08-15.csv": {
+      "sha256": "695c0e50b70a814432e66e4aa69608ad011f2efc8577a9ee520b1dd7fd94649f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-15T12:00Z&publishDateTimeTo=2025-08-15T22:00Z&format=csv"
+    },
+    "NDF-2025-08-16.csv": {
+      "sha256": "899290a16d8364777de4129ae225bb2b31016c3535cc04d9a5b862a3690b939b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-16T12:00Z&publishDateTimeTo=2025-08-16T22:00Z&format=csv"
+    },
+    "NDF-2025-08-17.csv": {
+      "sha256": "2fcffbe2566d55608eacf6cbf27d10ac2b5cfaaec910649dcb06d559d59ddbd1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-17T12:00Z&publishDateTimeTo=2025-08-17T22:00Z&format=csv"
+    },
+    "NDF-2025-08-18.csv": {
+      "sha256": "a2d7207cf526fb31772b5379461945b7e9d007ddf4aed1bdc91ed6155b899e55",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-18T12:00Z&publishDateTimeTo=2025-08-18T22:00Z&format=csv"
+    },
+    "NDF-2025-08-19.csv": {
+      "sha256": "1643d09313157d3247ead360b476ca7846d708952741f31eccc4a11bde9ef24f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-19T12:00Z&publishDateTimeTo=2025-08-19T22:00Z&format=csv"
+    },
+    "NDF-2025-08-20.csv": {
+      "sha256": "3734fc62db8d4dde78eb3ac42339694a5ff13094b4459fb922601a8feb849ce8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-20T12:00Z&publishDateTimeTo=2025-08-20T22:00Z&format=csv"
+    },
+    "NDF-2025-08-21.csv": {
+      "sha256": "22b10d90f58d3e45597f5ae1262bcb64a1d117448c101117f35032c2c6233c14",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-21T12:00Z&publishDateTimeTo=2025-08-21T22:00Z&format=csv"
+    },
+    "NDF-2025-08-22.csv": {
+      "sha256": "fca973a6b9aae8fcc324ba56d2893d203ed4c36ff191946e303ba76950730fb1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-22T12:00Z&publishDateTimeTo=2025-08-22T22:00Z&format=csv"
+    },
+    "NDF-2025-08-23.csv": {
+      "sha256": "9817204a968e4eb5d3c5095209d62f447612fc12c7d98ad7b004660c363d473f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-23T12:00Z&publishDateTimeTo=2025-08-23T22:00Z&format=csv"
+    },
+    "NDF-2025-08-24.csv": {
+      "sha256": "f61d8421a964e685e0dde8732b17fd7f160aefd0fbbacb4db1b0854e75ee23f6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-24T12:00Z&publishDateTimeTo=2025-08-24T22:00Z&format=csv"
+    },
+    "NDF-2025-08-25.csv": {
+      "sha256": "6e5169e1d378e8c3ea050d1b0a2e425bb92de3612dea8e06bc7048b7a16e6847",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-25T12:00Z&publishDateTimeTo=2025-08-25T22:00Z&format=csv"
+    },
+    "NDF-2025-08-26.csv": {
+      "sha256": "6f2b82973d7ef8071fa46d4e4bbf56beb5635977d67fe8e165a54050016ad8b0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-26T12:00Z&publishDateTimeTo=2025-08-26T22:00Z&format=csv"
+    },
+    "NDF-2025-08-27.csv": {
+      "sha256": "b67f2d3cc926c185267ce6ad0d9b1e84eeac8be2e3115417bf7595016bbb74fe",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-27T12:00Z&publishDateTimeTo=2025-08-27T22:00Z&format=csv"
+    },
+    "NDF-2025-08-28.csv": {
+      "sha256": "e6e540d84b1e77c752bbb771daadc1492bd0429d3513d7ccb00725b613fe19ff",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-28T12:00Z&publishDateTimeTo=2025-08-28T22:00Z&format=csv"
+    },
+    "NDF-2025-08-29.csv": {
+      "sha256": "34d50dfd725e52540d05ee4f04030b5913892c6361718597b6a836c11fb1ab54",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-29T12:00Z&publishDateTimeTo=2025-08-29T22:00Z&format=csv"
+    },
+    "NDF-2025-08-30.csv": {
+      "sha256": "ebc928a454ff7d79e4525da7e8c813bae448257c11be09446fd3bc29e1accd68",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-30T12:00Z&publishDateTimeTo=2025-08-30T22:00Z&format=csv"
+    },
+    "NDF-2025-08-31.csv": {
+      "sha256": "7c6c326ac6e742834a376955d04e8312371b7b4e490fb3aff433b5134c06c048",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-08-31T12:00Z&publishDateTimeTo=2025-08-31T22:00Z&format=csv"
+    },
+    "NDF-2025-09-01.csv": {
+      "sha256": "30701b2b5dc53f5b5578930b746153c1d9a2a51ff9acdd9ae3f4d3bf87a816f7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-01T12:00Z&publishDateTimeTo=2025-09-01T22:00Z&format=csv"
+    },
+    "NDF-2025-09-02.csv": {
+      "sha256": "cc9e25489d6921ea4cb8a12421bcdb8e34d7e07bcc1669ae290f10fbf0403274",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-02T12:00Z&publishDateTimeTo=2025-09-02T22:00Z&format=csv"
+    },
+    "NDF-2025-09-03.csv": {
+      "sha256": "dc65437058daa4a5d66b53fd4e82dee9115f66ec160e3f2463989932dd2e69f0",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-03T12:00Z&publishDateTimeTo=2025-09-03T22:00Z&format=csv"
+    },
+    "NDF-2025-09-04.csv": {
+      "sha256": "e7bbea3ef24664c1260e1b82ea98204ebda8cb4425b48ec9657412414306e602",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-04T12:00Z&publishDateTimeTo=2025-09-04T22:00Z&format=csv"
+    },
+    "NDF-2025-09-05.csv": {
+      "sha256": "061bc54fb72a9198a61ec13d87313cc87169a95ca958300b2d2f127944d90fc2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-05T12:00Z&publishDateTimeTo=2025-09-05T22:00Z&format=csv"
+    },
+    "NDF-2025-09-06.csv": {
+      "sha256": "f185c5bf0bc1866bc15764d6b78c7cfb51c984b29ceea5ecc02696683e960381",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-06T12:00Z&publishDateTimeTo=2025-09-06T22:00Z&format=csv"
+    },
+    "NDF-2025-09-07.csv": {
+      "sha256": "a7f45e458158f675639154a343c064db9d12c31b81db4aa58bd8cc4f8cea9213",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-07T12:00Z&publishDateTimeTo=2025-09-07T22:00Z&format=csv"
+    },
+    "NDF-2025-09-08.csv": {
+      "sha256": "d0549269c844377677372368c4d52b7de1cdc62e22e8e534a5eb8000f1804307",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-08T12:00Z&publishDateTimeTo=2025-09-08T22:00Z&format=csv"
+    },
+    "NDF-2025-09-09.csv": {
+      "sha256": "0469d587815e53aff1dabd3a48ee4729c06eeb889d292a271f919284f792a76c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-09T12:00Z&publishDateTimeTo=2025-09-09T22:00Z&format=csv"
+    },
+    "NDF-2025-09-10.csv": {
+      "sha256": "b736cc036858dded34633fbc1e0a0d6a6de3d7cdd8fa7244b3fb00624a939427",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-10T12:00Z&publishDateTimeTo=2025-09-10T22:00Z&format=csv"
+    },
+    "NDF-2025-09-11.csv": {
+      "sha256": "9c1ba8c769de1cfd3d15264debee92b6b8b2ad753d8d79f01128122654c86d8e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-11T12:00Z&publishDateTimeTo=2025-09-11T22:00Z&format=csv"
+    },
+    "NDF-2025-09-12.csv": {
+      "sha256": "27e974967e6971c43658cead6d6b219cd50a40644bf14498206cb15a843e6bc3",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-12T12:00Z&publishDateTimeTo=2025-09-12T22:00Z&format=csv"
+    },
+    "NDF-2025-09-13.csv": {
+      "sha256": "52b4bc0f577f65833970b5b28d3faaa1e2cf445a9aba27660fbff54a79fe9d0e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-13T12:00Z&publishDateTimeTo=2025-09-13T22:00Z&format=csv"
+    },
+    "NDF-2025-09-14.csv": {
+      "sha256": "bbb2727138c043e550b48dae76587dcbafdf156819e911b02b21bc82e63dd418",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-14T12:00Z&publishDateTimeTo=2025-09-14T22:00Z&format=csv"
+    },
+    "NDF-2025-09-15.csv": {
+      "sha256": "6c415d75b3441a4e3a9c0023ee70f385e59a0b4a7d52cb86d6c7c5b390c3972f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-15T12:00Z&publishDateTimeTo=2025-09-15T22:00Z&format=csv"
+    },
+    "NDF-2025-09-16.csv": {
+      "sha256": "a6a319c14aa98de242da182f2ac4f40ed7430d4b8156c179be6bfb4f343d4410",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-16T12:00Z&publishDateTimeTo=2025-09-16T22:00Z&format=csv"
+    },
+    "NDF-2025-09-17.csv": {
+      "sha256": "9dc25f0e397ba3870f9f7eddef04d0d4c23f42954f1ecea01e8ebc8d876b2ba4",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-17T12:00Z&publishDateTimeTo=2025-09-17T22:00Z&format=csv"
+    },
+    "NDF-2025-09-18.csv": {
+      "sha256": "e5f0814edaaefc11435b116f0e364aa28ac35d7c66463f5a16a1168cce7e9c8c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-18T12:00Z&publishDateTimeTo=2025-09-18T22:00Z&format=csv"
+    },
+    "NDF-2025-09-19.csv": {
+      "sha256": "86647f69bed221c17ca367339915f9a31dc524a038c392b5d014eb73a27ed866",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-19T12:00Z&publishDateTimeTo=2025-09-19T22:00Z&format=csv"
+    },
+    "NDF-2025-09-20.csv": {
+      "sha256": "79053ad0174d8cc10297eb80104ee9527a069a0a2b87c5648430ce87a24704c1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-20T12:00Z&publishDateTimeTo=2025-09-20T22:00Z&format=csv"
+    },
+    "NDF-2025-09-21.csv": {
+      "sha256": "d777d410edc348c2065b760a55c11b49b14174adb45509475abf72012d9da1cf",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-21T12:00Z&publishDateTimeTo=2025-09-21T22:00Z&format=csv"
+    },
+    "NDF-2025-09-22.csv": {
+      "sha256": "31fa5b63a066cb5758e1f2b024792f07183173107d0bb47691361a9f16e71b54",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-22T12:00Z&publishDateTimeTo=2025-09-22T22:00Z&format=csv"
+    },
+    "NDF-2025-09-23.csv": {
+      "sha256": "19f084a8ed042e25520a3a8cf8e635ca63bcd8db4ddff1421ad8eaf2851acd84",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-23T12:00Z&publishDateTimeTo=2025-09-23T22:00Z&format=csv"
+    },
+    "NDF-2025-09-24.csv": {
+      "sha256": "a8e55a2964455d40670bc69151283b11cda38802d4f6a7096583f9e2c8c3ae7f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-24T12:00Z&publishDateTimeTo=2025-09-24T22:00Z&format=csv"
+    },
+    "NDF-2025-09-25.csv": {
+      "sha256": "3db93dcb2cabdc342008348eb3fd350d1c665dbc691c3b2b364c93a02a1e1f82",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-25T12:00Z&publishDateTimeTo=2025-09-25T22:00Z&format=csv"
+    },
+    "NDF-2025-09-26.csv": {
+      "sha256": "ad9350d5db4a9611b80c25d46e38ac65deb2ee6df2f9c81367f9936aebd1405b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-26T12:00Z&publishDateTimeTo=2025-09-26T22:00Z&format=csv"
+    },
+    "NDF-2025-09-27.csv": {
+      "sha256": "b5a68e4e034d89cbb9ff72501635513a677af3b3cc17b6fc8da168c017382b35",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-27T12:00Z&publishDateTimeTo=2025-09-27T22:00Z&format=csv"
+    },
+    "NDF-2025-09-28.csv": {
+      "sha256": "7b67600b6da22c6d2636a380997c8918b4b3e7ecb8f8012347da7ef0568b953f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-28T12:00Z&publishDateTimeTo=2025-09-28T22:00Z&format=csv"
+    },
+    "NDF-2025-09-29.csv": {
+      "sha256": "1099d30e47d9b1e5aaa1d49e35b0dd53e42aaad41b614f8b06596f1db480a1c9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-29T12:00Z&publishDateTimeTo=2025-09-29T22:00Z&format=csv"
+    },
+    "NDF-2025-09-30.csv": {
+      "sha256": "81c1196f5ef40fe425a12b42264b6de69fa2426fbf0e0b6f3c38483e33e84764",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-09-30T12:00Z&publishDateTimeTo=2025-09-30T22:00Z&format=csv"
+    },
+    "NDF-2025-10-01.csv": {
+      "sha256": "88bad8a0575fd9befad35f84513c887dad04bb0914ced9f8fc338318cf7cbcc8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-01T12:00Z&publishDateTimeTo=2025-10-01T22:00Z&format=csv"
+    },
+    "NDF-2025-10-02.csv": {
+      "sha256": "91da37cab88406f29bc99a9259f8482a3483dda32da5f1943077560ab8b03f30",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-02T12:00Z&publishDateTimeTo=2025-10-02T22:00Z&format=csv"
+    },
+    "NDF-2025-10-03.csv": {
+      "sha256": "89d8e43a348891ca2acf95090a1a5d1a5e0378ec5262ec8737dcd0a43916037f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-03T12:00Z&publishDateTimeTo=2025-10-03T22:00Z&format=csv"
+    },
+    "NDF-2025-10-04.csv": {
+      "sha256": "76b2aad0f00cf4d63c3409aec0d037e17973127f063432cddb612da78c8e3bc6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-04T12:00Z&publishDateTimeTo=2025-10-04T22:00Z&format=csv"
+    },
+    "NDF-2025-10-05.csv": {
+      "sha256": "61ab7089d3612931541fa7e0935592889fd40da86724b76d18e315a8a56003bd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-05T12:00Z&publishDateTimeTo=2025-10-05T22:00Z&format=csv"
+    },
+    "NDF-2025-10-06.csv": {
+      "sha256": "36704793b0387e308caadc9433e63d1cb9915f300c3150951eb955d9c4eaf027",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-06T12:00Z&publishDateTimeTo=2025-10-06T22:00Z&format=csv"
+    },
+    "NDF-2025-10-07.csv": {
+      "sha256": "abe8e7c86f73afe8b5f9428915578f60ce095f575322133a2da8210ae44ab37a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-07T12:00Z&publishDateTimeTo=2025-10-07T22:00Z&format=csv"
+    },
+    "NDF-2025-10-08.csv": {
+      "sha256": "44429ccd79f0234d825ff0c404d386f1006e9304c841cdcdd72e90e31a7a94d1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-08T12:00Z&publishDateTimeTo=2025-10-08T22:00Z&format=csv"
+    },
+    "NDF-2025-10-09.csv": {
+      "sha256": "80e252d0611f958fac2c0f1edc6297afe693a0c4bf5ae8f3f70b636e62b9bce6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-09T12:00Z&publishDateTimeTo=2025-10-09T22:00Z&format=csv"
+    },
+    "NDF-2025-10-10.csv": {
+      "sha256": "e0bf9a4f251b08730a9f12144898d020d2b1ba4a1268ad2fbb8527beb00b59ca",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-10T12:00Z&publishDateTimeTo=2025-10-10T22:00Z&format=csv"
+    },
+    "NDF-2025-10-11.csv": {
+      "sha256": "d16ff6613b29044ef80c4cc6458b5ae9ee8a6caab648dbec7d21d38553f85e6f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-11T12:00Z&publishDateTimeTo=2025-10-11T22:00Z&format=csv"
+    },
+    "NDF-2025-10-12.csv": {
+      "sha256": "3ea09fbeca5ee1c4c3af8fbb219be92b625d083ae9c1ef3282e4efa0340e1d30",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-12T12:00Z&publishDateTimeTo=2025-10-12T22:00Z&format=csv"
+    },
+    "NDF-2025-10-13.csv": {
+      "sha256": "64bde4b8116b02e28ab8554cd92494c334dff03a4dd8502bf52b0619906b5a11",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-13T12:00Z&publishDateTimeTo=2025-10-13T22:00Z&format=csv"
+    },
+    "NDF-2025-10-14.csv": {
+      "sha256": "3ce5a64e1c5383562487dd9e6a6f30ef041d35f1a1f18f72bdcfb592db098f80",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-14T12:00Z&publishDateTimeTo=2025-10-14T22:00Z&format=csv"
+    },
+    "NDF-2025-10-15.csv": {
+      "sha256": "56141bb5bebce7c01813dc00d992686fb20fb746905c2fe7f9b874baf4d8f5a9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-15T12:00Z&publishDateTimeTo=2025-10-15T22:00Z&format=csv"
+    },
+    "NDF-2025-10-16.csv": {
+      "sha256": "4e59fc11b7473b60d8365e571868923772fe7bfb4b7ef25d3191c652238e86ac",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-16T12:00Z&publishDateTimeTo=2025-10-16T22:00Z&format=csv"
+    },
+    "NDF-2025-10-17.csv": {
+      "sha256": "282c3c4e50866910242eb51d48540ebb0fec84d655926e6f3a5e20b664f4a329",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-17T12:00Z&publishDateTimeTo=2025-10-17T22:00Z&format=csv"
+    },
+    "NDF-2025-10-18.csv": {
+      "sha256": "454be92038085021fdb9b9b548c06d04b6960936a844a43bb5054c88dae14a23",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-18T12:00Z&publishDateTimeTo=2025-10-18T22:00Z&format=csv"
+    },
+    "NDF-2025-10-19.csv": {
+      "sha256": "ac6ffdb878b59d0635d9ce165373e972f759fbf6e566032fda92543e085a46e2",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-19T12:00Z&publishDateTimeTo=2025-10-19T22:00Z&format=csv"
+    },
+    "NDF-2025-10-20.csv": {
+      "sha256": "8c408ce49e27688f6ab3bb730658fe69a8c75331db30b446c5ae6a80914951b7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-20T12:00Z&publishDateTimeTo=2025-10-20T22:00Z&format=csv"
+    },
+    "NDF-2025-10-21.csv": {
+      "sha256": "41cc3e056dd6e2a54ed34fc7d2242c1af9c594d0aca0852b0d8f6f4f2a30ffb5",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-21T12:00Z&publishDateTimeTo=2025-10-21T22:00Z&format=csv"
+    },
+    "NDF-2025-10-22.csv": {
+      "sha256": "dbaca03851bbbe469a11dd988a3d97a553447c57333dd436d07d9a30720005d1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-22T12:00Z&publishDateTimeTo=2025-10-22T22:00Z&format=csv"
+    },
+    "NDF-2025-10-23.csv": {
+      "sha256": "eeb46b88c76516b4ff27ea01b332d06645fd4dde30341f7e7613488ebc6b5256",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-23T12:00Z&publishDateTimeTo=2025-10-23T22:00Z&format=csv"
+    },
+    "NDF-2025-10-24.csv": {
+      "sha256": "777bedf5c335d228f83bd5682aacad525bdb3d8c8d76ed9d058d96694f75d2ea",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-24T12:00Z&publishDateTimeTo=2025-10-24T22:00Z&format=csv"
+    },
+    "NDF-2025-10-25.csv": {
+      "sha256": "fb761eb10aa3e63ecdc9ffba9a94a1412fc6f49d454122127ca2ce27a1750d55",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-25T12:00Z&publishDateTimeTo=2025-10-25T22:00Z&format=csv"
+    },
+    "NDF-2025-10-26.csv": {
+      "sha256": "b1265acd34ae2c51642e362743f2d0f62a3d74ed332be12b3a7904db85c8976d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-26T12:00Z&publishDateTimeTo=2025-10-26T22:00Z&format=csv"
+    },
+    "NDF-2025-10-27.csv": {
+      "sha256": "37d926300b0093855b785a94ebd6ae24fed1026aef38055cf0bffa6a551aab0c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-27T12:00Z&publishDateTimeTo=2025-10-27T22:00Z&format=csv"
+    },
+    "NDF-2025-10-28.csv": {
+      "sha256": "46fc2d5d9da3f3981f6171b6bd3fae253f7d90b3f862ff7177b17bf943290576",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-28T12:00Z&publishDateTimeTo=2025-10-28T22:00Z&format=csv"
+    },
+    "NDF-2025-10-29.csv": {
+      "sha256": "de52bfd7969185d18c458ab0a7e1b5735218479890a926916ad9007fa7b7d44b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-29T12:00Z&publishDateTimeTo=2025-10-29T22:00Z&format=csv"
+    },
+    "NDF-2025-10-30.csv": {
+      "sha256": "301d2a5108c7607b433c5dd067aac805dff57b747fa05a067b2e686da868a7cc",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-30T12:00Z&publishDateTimeTo=2025-10-30T22:00Z&format=csv"
+    },
+    "NDF-2025-10-31.csv": {
+      "sha256": "6dc216357332a4feb744592f9c0039ec7c2e21eea153cde2e28f4451249c4646",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-10-31T12:00Z&publishDateTimeTo=2025-10-31T22:00Z&format=csv"
+    },
+    "NDF-2025-11-01.csv": {
+      "sha256": "71a0f167e1284dad337121aae05a55ba1e05d6cc2ffb2d114b833fbabd6c0987",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-01T12:00Z&publishDateTimeTo=2025-11-01T22:00Z&format=csv"
+    },
+    "NDF-2025-11-02.csv": {
+      "sha256": "b1c9156198cf27a710e4c62722164cc3d10e48fa2ccc0b955debbafd040cd000",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-02T12:00Z&publishDateTimeTo=2025-11-02T22:00Z&format=csv"
+    },
+    "NDF-2025-11-03.csv": {
+      "sha256": "41007eabedf2a7ec4875263b8e61383c14d28937d34e760cae9405db308900ef",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-03T12:00Z&publishDateTimeTo=2025-11-03T22:00Z&format=csv"
+    },
+    "NDF-2025-11-04.csv": {
+      "sha256": "a4caad95e867bc7b37ba92a1408f3ea584facc31ba4ebd05a530c53aebd241ce",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-04T12:00Z&publishDateTimeTo=2025-11-04T22:00Z&format=csv"
+    },
+    "NDF-2025-11-05.csv": {
+      "sha256": "7eda01738f4b7b50211e534f8cfba9259e9890ee85f30cc14d53e6700612e039",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-05T12:00Z&publishDateTimeTo=2025-11-05T22:00Z&format=csv"
+    },
+    "NDF-2025-11-06.csv": {
+      "sha256": "aff049d843818ae63be5d6a89a99e1953a7fb077d50ffbea1633d96504ae9216",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-06T12:00Z&publishDateTimeTo=2025-11-06T22:00Z&format=csv"
+    },
+    "NDF-2025-11-07.csv": {
+      "sha256": "404f6850eb5294432d994ee8b4964e853b0e9293a25c187c5cf25a6c4b5736f1",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-07T12:00Z&publishDateTimeTo=2025-11-07T22:00Z&format=csv"
+    },
+    "NDF-2025-11-08.csv": {
+      "sha256": "dcd0efbae6d9fb9c55812d77d8c77c36e1386fb6c5924a744fc292bf8717b1d9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-08T12:00Z&publishDateTimeTo=2025-11-08T22:00Z&format=csv"
+    },
+    "NDF-2025-11-09.csv": {
+      "sha256": "16f9e0d68f83636bcd8a97969ccefa9807d8635f717f51954a230cb105e7889f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-09T12:00Z&publishDateTimeTo=2025-11-09T22:00Z&format=csv"
+    },
+    "NDF-2025-11-10.csv": {
+      "sha256": "c4d2151c2869d0210c68afb04ebc3bdce4f7266d437cf24e2f7f02a853e3283a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-10T12:00Z&publishDateTimeTo=2025-11-10T22:00Z&format=csv"
+    },
+    "NDF-2025-11-11.csv": {
+      "sha256": "ee8f66072bc83083b71b634b057a8ae14c0ad55bb1c07b32887b1b64f8d3197f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-11T12:00Z&publishDateTimeTo=2025-11-11T22:00Z&format=csv"
+    },
+    "NDF-2025-11-12.csv": {
+      "sha256": "822a56058320326a29e215d83fa8db944734d02e36f09b37afcd53d6b21c42fa",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-12T12:00Z&publishDateTimeTo=2025-11-12T22:00Z&format=csv"
+    },
+    "NDF-2025-11-13.csv": {
+      "sha256": "1caa97b52079d27ccb5227c0b9c4a516fd1f2d721c7610ff065411aa1924a175",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-13T12:00Z&publishDateTimeTo=2025-11-13T22:00Z&format=csv"
+    },
+    "NDF-2025-11-14.csv": {
+      "sha256": "d3ae5cb69b96bc969917cb333fa8b4867d962e30cb4dc3b8b5177eeeab1432e8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-14T12:00Z&publishDateTimeTo=2025-11-14T22:00Z&format=csv"
+    },
+    "NDF-2025-11-15.csv": {
+      "sha256": "042bb189e9f76a4903016fa76bf68b04c03b1d7ee87674e5b16a6687c50e0f1d",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-15T12:00Z&publishDateTimeTo=2025-11-15T22:00Z&format=csv"
+    },
+    "NDF-2025-11-16.csv": {
+      "sha256": "a672aed0835dcc8644e827444808f285a889112035372cfea359d2991d646512",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-16T12:00Z&publishDateTimeTo=2025-11-16T22:00Z&format=csv"
+    },
+    "NDF-2025-11-17.csv": {
+      "sha256": "52703c52d55a0d526737ad92f0935c95d32f7a833d3c283bde105950c7d75b44",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-17T12:00Z&publishDateTimeTo=2025-11-17T22:00Z&format=csv"
+    },
+    "NDF-2025-11-18.csv": {
+      "sha256": "5cf4ceff7784809ceee8a84a87ddc9a21c048eba8b0e3c58a9173a1b3bb4d0da",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-18T12:00Z&publishDateTimeTo=2025-11-18T22:00Z&format=csv"
+    },
+    "NDF-2025-11-19.csv": {
+      "sha256": "35f37b6d3f7593018b4f0bc6af7c1f16a0a5f167f569084ded0d92cdc6a0883e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-19T12:00Z&publishDateTimeTo=2025-11-19T22:00Z&format=csv"
+    },
+    "NDF-2025-11-20.csv": {
+      "sha256": "8c9861b66559a5670d5b66cba90e21d1cb489468460b1becde636e855e4ccae6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-20T12:00Z&publishDateTimeTo=2025-11-20T22:00Z&format=csv"
+    },
+    "NDF-2025-11-21.csv": {
+      "sha256": "850c085b2f22fc6b390c571069c38e31994a9884e9dda7b7b172f6b7adf43cd6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-21T12:00Z&publishDateTimeTo=2025-11-21T22:00Z&format=csv"
+    },
+    "NDF-2025-11-22.csv": {
+      "sha256": "fe29c29adbd1058295e26cc1671bbd32777a1930879ff8f6ed2de4e10b54dee7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-22T12:00Z&publishDateTimeTo=2025-11-22T22:00Z&format=csv"
+    },
+    "NDF-2025-11-23.csv": {
+      "sha256": "cbc1b9ee0b69a201dd4bc216bde49df8f6eee417a21c32c569598df7de5edf8e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-23T12:00Z&publishDateTimeTo=2025-11-23T22:00Z&format=csv"
+    },
+    "NDF-2025-11-24.csv": {
+      "sha256": "868228f94ef1f2caf16ce866692ec5031450edbf5e2ccc7ee57a64fc5ad7a3ba",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-24T12:00Z&publishDateTimeTo=2025-11-24T22:00Z&format=csv"
+    },
+    "NDF-2025-11-25.csv": {
+      "sha256": "d97fa378426af981847c408b6342ae2aa41a1c5b1402a226c157d39540f89a00",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-25T12:00Z&publishDateTimeTo=2025-11-25T22:00Z&format=csv"
+    },
+    "NDF-2025-11-26.csv": {
+      "sha256": "69657fd878ce9ac87fec48f752446f38c42e9e6fe232821ae85c38d835a4c49c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-26T12:00Z&publishDateTimeTo=2025-11-26T22:00Z&format=csv"
+    },
+    "NDF-2025-11-27.csv": {
+      "sha256": "43d143f9da5baba16cb9d17c00cb0299da9865ba0bec9b6bf6dfcf244f15f024",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-27T12:00Z&publishDateTimeTo=2025-11-27T22:00Z&format=csv"
+    },
+    "NDF-2025-11-28.csv": {
+      "sha256": "282ea632fc23d8003e36fdcad3b047f49c791dc4b2183367a8e73c73a31d8ce9",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-28T12:00Z&publishDateTimeTo=2025-11-28T22:00Z&format=csv"
+    },
+    "NDF-2025-11-29.csv": {
+      "sha256": "cb1662c1aeedee54f3f19be31df087febe3a1d33bb28b54c603c985d48f5ed03",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-29T12:00Z&publishDateTimeTo=2025-11-29T22:00Z&format=csv"
+    },
+    "NDF-2025-11-30.csv": {
+      "sha256": "546f75610db47f72e76910cd75ec0e589159abdb58cb669e36cc06586454a8fd",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-11-30T12:00Z&publishDateTimeTo=2025-11-30T22:00Z&format=csv"
+    },
+    "NDF-2025-12-01.csv": {
+      "sha256": "999dca19772e1b682f2444755d591980e0df26295d90ca5742b83ebcb034e871",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-01T12:00Z&publishDateTimeTo=2025-12-01T22:00Z&format=csv"
+    },
+    "NDF-2025-12-02.csv": {
+      "sha256": "d4cfd19c73534b3edd6298b37263142b18ea06e580b1ba16fe9c1f998d47b080",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-02T12:00Z&publishDateTimeTo=2025-12-02T22:00Z&format=csv"
+    },
+    "NDF-2025-12-03.csv": {
+      "sha256": "9dbad6753b6545874864829ffa5f5ca077d6779a12785ed2917256a1b9cc906c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-03T12:00Z&publishDateTimeTo=2025-12-03T22:00Z&format=csv"
+    },
+    "NDF-2025-12-04.csv": {
+      "sha256": "d43609cdd0e4a44ed4b32cba3047b235f239a1e74360b199fcbfafc333dafc8c",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-04T12:00Z&publishDateTimeTo=2025-12-04T22:00Z&format=csv"
+    },
+    "NDF-2025-12-05.csv": {
+      "sha256": "a5ac52f02d3dae50682c7d42ab11e5201dc604d79cb78344dc425adcf8506efb",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-05T12:00Z&publishDateTimeTo=2025-12-05T22:00Z&format=csv"
+    },
+    "NDF-2025-12-06.csv": {
+      "sha256": "e0447d4133a7f21e45f82a141cee9d0edc68b2c0d19007024b86edcc814e110b",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-06T12:00Z&publishDateTimeTo=2025-12-06T22:00Z&format=csv"
+    },
+    "NDF-2025-12-07.csv": {
+      "sha256": "3dd5903d8008ec81704e107e2d354a9047fea83a971ad7d94814710cfca8a378",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-07T12:00Z&publishDateTimeTo=2025-12-07T22:00Z&format=csv"
+    },
+    "NDF-2025-12-08.csv": {
+      "sha256": "eec6a0c24b72b1bed5a904362e5c88940b407f7b629642117ef21912fa1c247f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-08T12:00Z&publishDateTimeTo=2025-12-08T22:00Z&format=csv"
+    },
+    "NDF-2025-12-09.csv": {
+      "sha256": "76e5b5d69b5465212242879a56c258f7cfd512b508017e49c8c0e5f3ad2a282f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-09T12:00Z&publishDateTimeTo=2025-12-09T22:00Z&format=csv"
+    },
+    "NDF-2025-12-10.csv": {
+      "sha256": "a850a2efdd6dc3a7275ec02884e272a025ca20d57f0c05c87f1f757413aa4f02",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-10T12:00Z&publishDateTimeTo=2025-12-10T22:00Z&format=csv"
+    },
+    "NDF-2025-12-11.csv": {
+      "sha256": "77eea33799c38fab1de9e20646852752c04c4d018bddb656616ccf277c9c86c6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-11T12:00Z&publishDateTimeTo=2025-12-11T22:00Z&format=csv"
+    },
+    "NDF-2025-12-12.csv": {
+      "sha256": "8c6d18ef89966dd4409cf9f799c828f42fe6b5abff74d6402d8a8aff4f3290ba",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-12T12:00Z&publishDateTimeTo=2025-12-12T22:00Z&format=csv"
+    },
+    "NDF-2025-12-13.csv": {
+      "sha256": "0a51d8546e015cbfc67c49849282fd91ea7af880842551d220fb8d686aff370e",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-13T12:00Z&publishDateTimeTo=2025-12-13T22:00Z&format=csv"
+    },
+    "NDF-2025-12-14.csv": {
+      "sha256": "ea20a8505e2729b502a3c50a95ea5b63e530781cce56d6952018e00a71ac71c7",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-14T12:00Z&publishDateTimeTo=2025-12-14T22:00Z&format=csv"
+    },
+    "NDF-2025-12-15.csv": {
+      "sha256": "02cd0e87f48b7001fb033cab1bc66bf6df4aa97418f63e106728ea8fe0ad0296",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-15T12:00Z&publishDateTimeTo=2025-12-15T22:00Z&format=csv"
+    },
+    "NDF-2025-12-16.csv": {
+      "sha256": "af9b4aaa0cba4915e310ff2f5d99193903a7d6cd4e552257c23aba282983df53",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-16T12:00Z&publishDateTimeTo=2025-12-16T22:00Z&format=csv"
+    },
+    "NDF-2025-12-17.csv": {
+      "sha256": "2d5accd9361dd157bbe5f5266278dc63ab27f6afa0c91a58c46af5ae80dbb310",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-17T12:00Z&publishDateTimeTo=2025-12-17T22:00Z&format=csv"
+    },
+    "NDF-2025-12-18.csv": {
+      "sha256": "e9cfbffefde11275de650a828f711cab349ac99ed92ba9f1e7c82f018ebfc4c6",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-18T12:00Z&publishDateTimeTo=2025-12-18T22:00Z&format=csv"
+    },
+    "NDF-2025-12-19.csv": {
+      "sha256": "c0f9ea015977b1760f47d0caa6a42139d0ac2b1abc9e6d3c96097f1488c64a65",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-19T12:00Z&publishDateTimeTo=2025-12-19T22:00Z&format=csv"
+    },
+    "NDF-2025-12-20.csv": {
+      "sha256": "29b425fd8a86178ba67895b54782543cb2bc7b78d708e98eb459bea48fb1ddba",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-20T12:00Z&publishDateTimeTo=2025-12-20T22:00Z&format=csv"
+    },
+    "NDF-2025-12-21.csv": {
+      "sha256": "ed777cad40cfec28a802f1b2ee3c287af94b0785a3fd7d4784ef11ff1691c336",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-21T12:00Z&publishDateTimeTo=2025-12-21T22:00Z&format=csv"
+    },
+    "NDF-2025-12-22.csv": {
+      "sha256": "fd342a7c66d88893cf010a1b48e2603d741696ced58fcf9702bcd370e19bd964",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-22T12:00Z&publishDateTimeTo=2025-12-22T22:00Z&format=csv"
+    },
+    "NDF-2025-12-23.csv": {
+      "sha256": "af64dc41c4f170899aa8826757dc2a9ce15cb64d2d1ab80a9e3367baa25fdddc",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-23T12:00Z&publishDateTimeTo=2025-12-23T22:00Z&format=csv"
+    },
+    "NDF-2025-12-24.csv": {
+      "sha256": "f9dc91ba88a722a910dc02fd8370d7530cfc8715e657d70041b8a3a28321bd5a",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-24T12:00Z&publishDateTimeTo=2025-12-24T22:00Z&format=csv"
+    },
+    "NDF-2025-12-25.csv": {
+      "sha256": "4554ce70124374402e8beb9975d2ba36f61b10595e191b646a267dd16517849f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-25T12:00Z&publishDateTimeTo=2025-12-25T22:00Z&format=csv"
+    },
+    "NDF-2025-12-26.csv": {
+      "sha256": "0e9850ec18812daea3adf8d88c5129a5c75be00c4c85aabcb4e28941a3ab8ff8",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-26T12:00Z&publishDateTimeTo=2025-12-26T22:00Z&format=csv"
+    },
+    "NDF-2025-12-27.csv": {
+      "sha256": "36c190862f6cc040a0fbf8b4e93adb41e5ed1f1c4759627af7b6822cbd501f37",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-27T12:00Z&publishDateTimeTo=2025-12-27T22:00Z&format=csv"
+    },
+    "NDF-2025-12-28.csv": {
+      "sha256": "f0dbc675f2b6b98cee47f2667e6d459bad2a885b3032c3477e1ee90bb6507379",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-28T12:00Z&publishDateTimeTo=2025-12-28T22:00Z&format=csv"
+    },
+    "NDF-2025-12-29.csv": {
+      "sha256": "61bd17e9784700986763fe823995811dab805751310f848470faa0f0a65d6507",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-29T12:00Z&publishDateTimeTo=2025-12-29T22:00Z&format=csv"
+    },
+    "NDF-2025-12-30.csv": {
+      "sha256": "5347773fc9d2fe954983e88da90f4aeb5ab170da3c6eb9a29e8c87e8204a384f",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF?publishDateTimeFrom=2025-12-30T12:00Z&publishDateTimeTo=2025-12-30T22:00Z&format=csv"
+    }
+  },
+  "licence": "https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/",
+  "projection_sha256": {
+    "editions": "1abfec48dc4702101f9b19e663c31a3fc6370cce8086d0459e3bea3851f4c580",
+    "outturn": "4b3ad6c9f51bae0c91f6349f391a610b72c321ba4116965b9678d91d485c771e"
+  }
+}
