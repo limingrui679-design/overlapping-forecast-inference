@@ -4,6 +4,8 @@
 
 In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score.
 
+[**How much does the block calendar matter?**](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#alignment) Keeping test dates and release cutoffs fixed, counting history backwards from the first test block reduced rolling coverage from 77.32% to 76.34% in the eight new regions at a 28-day delay. The score improved from 17.36 to 17.15. [Compare all 1,176 matched settings](ALIGNMENT.md).
+
 ![Coverage and the price of wider intervals, Coverage (%)](comparison.svg)
 
 SWPP has just 41.59% rolling coverage. A shift adjustment reaches 69.13% there but weakens coverage across regions. The shift checks are exploratory. Reporting lags are scenarios applied to historical files.

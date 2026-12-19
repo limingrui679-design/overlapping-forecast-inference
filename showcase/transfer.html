@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Will an 80% interval travel to a new grid? · Overlapping Forecast Inference</title><meta name="description" content="In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score.">
-<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script></head>
+<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script><script defer src="alignment.js"></script></head>
 <body style="--ink:#874525;--zero:0.000000%">
 <header><strong>Overlapping Forecast Inference</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">14 grid operators · 28 calendar offsets · 3 reporting lags</p><h1>Will an 80% interval travel to a new grid?</h1></div><p>In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score.</p></div>
@@ -69,7 +69,44 @@
 <p class="hint">Original group. The envelope spans both the rolling and shifted intervals.</p>
 <div class="split"><figure><figcaption>Coverage (%)</figcaption><div class="line"><span>Source</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:89.515500%"></i></span><b>89.52</b></div><div class="line"><span>Local frozen</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:93.953600%"></i></span><b>93.95</b></div><div class="line"><span>Rolling local</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:88.554700%"></i></span><b>88.55</b></div><div class="line"><span>Shrinkage</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:90.110700%"></i></span><b>90.11</b></div><div class="line"><span>Shifted</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:71.063100%"></i></span><b>71.06</b></div><div class="line"><span>Envelope</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:88.554700%"></i></span><b>88.55</b></div></figure>
 <table><caption>PJM · 28 d delay · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Covered (%)</th><th scope="col">Width</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Source</th><td data-name="Covered (%)">89.52</td><td data-name="Width">8.68</td><td data-name="Score">9.44</td></tr><tr><th scope="row">Local frozen</th><td data-name="Covered (%)">93.95</td><td data-name="Width">9.24</td><td data-name="Score">9.70</td></tr><tr><th scope="row">Rolling local</th><td data-name="Covered (%)">88.55</td><td data-name="Width">8.78</td><td data-name="Score">9.60</td></tr><tr><th scope="row">Shrinkage</th><td data-name="Covered (%)">90.11</td><td data-name="Width">8.75</td><td data-name="Score">9.50</td></tr><tr><th scope="row">Shifted</th><td data-name="Covered (%)">71.06</td><td data-name="Width">8.78</td><td data-name="Score">12.49</td></tr><tr><th scope="row">Envelope</th><td data-name="Covered (%)">88.55</td><td data-name="Width">9.92</td><td data-name="Score">10.73</td></tr></tbody></table></div></article>
-<aside><b>Interpretation</b>SWPP has just 41.59% rolling coverage. A shift adjustment reaches 69.13% there but weakens coverage across regions. The shift checks are exploratory. Reporting lags are scenarios applied to historical files.</aside></section>
+<aside><b>Interpretation</b>SWPP has just 41.59% rolling coverage. A shift adjustment reaches 69.13% there but weakens coverage across regions. The shift checks are exploratory. Reporting lags are scenarios applied to historical files. <a href="#alignment">Check the calendar boundary ↓</a></aside></section>
+<section class="card clock-audit" id="alignment" aria-labelledby="alignment-title">
+<p class="kicker">Calendar sensitivity · 14 regions · 28 starting offsets · 3 delays</p>
+<h2 id="alignment-title">What changes when the training blocks meet the test dates?</h2>
+<p class="hint">Restarting the calendar in January 2025 left a gap of 3 or 31 days. Count backwards from the first test block to close that gap. Every test date and reporting cutoff stays fixed.</p>
+<fieldset class="align-options">
+  <legend>Choose a matched comparison</legend>
+  <label for="area">Grid or group<select id="area" disabled><option value="Unseen">Eight new regions</option><option value="Original">Six original regions</option></select></label>
+  <label for="delay">Reporting delay<select id="delay" disabled><option value="28">28 days</option><option value="0">0 days</option><option value="84">84 days</option></select></label>
+  <label for="method">Interval<select id="method" disabled><option value="2">Rolling local</option></select></label>
+  <label for="phase">Start offset<select id="phase" disabled aria-describedby="phase-tip"><option value="all">All 28 offsets</option></select></label>
+</fieldset>
+<p class="phase-tip" id="phase-tip">Choose one grid to inspect individual starting offsets.</p>
+<div class="align-results">
+<figure>
+<figcaption>Coverage · Vertical line marks the 80% target</figcaption>
+<div class="align-bar"><span>Restart</span><span aria-hidden="true"><i id="old-bar" style="width:77.3178%"></i></span><b id="old-coverage">77.32%</b></div>
+<div class="align-bar"><span>Aligned</span><span aria-hidden="true"><i id="new-bar" style="width:76.3438%"></i></span><b id="new-coverage">76.34%</b></div>
+<p class="phase-tip" id="align-count">224 region × offset pairs · 4,108 scored blocks. Adjacent offsets reuse days.</p>
+</figure>
+<table><caption>Mean width and interval score · Lower scores are better</caption>
+<thead><tr><th scope="col">Calendar</th><th scope="col">Width</th><th scope="col">Score</th></tr></thead>
+<tbody><tr><th scope="row">Restart</th><td data-name="Width" id="old-width">11.050</td><td data-name="Score" id="old-score">17.362</td></tr>
+<tr><th scope="row">Aligned</th><td data-name="Width" id="new-width">11.052</td><td data-name="Score" id="new-score">17.146</td></tr></tbody>
+</table>
+</div>
+<aside role="status" aria-atomic="true"><strong id="align-shift">Coverage fell by 0.97 percentage points. The score improved by 0.216.</strong>
+<p id="align-note">Rolling local had the lowest average score on both calendars. Omitting one region at a time, score changes ranged from −0.286 to −0.008.</p></aside>
+<details><summary>How often does the calendar matter?</summary>
+<p>In the eight new regions at a 28-day delay, rolling intervals missed more often. The mean distance outside the band, counting covered blocks as zero, fell from 0.631 to 0.609 points. The smaller penalty improved the score.</p>
+<p>For rolling local intervals, average width changed in all 1,176 comparisons. Coverage changed in 407. Fifty-one crossed up to the target and 78 fell below it. Scores improved in 605 comparisons and worsened in 571.</p>
+<p>The lowest-scoring method stayed the same for all six group and delay combinations. It changed in 12 of 42 individual grid and delay combinations. <a href="?area=SWPP&amp;delay=28&amp;method=5#alignment">See the change at SWPP →</a></p>
+<p>Intervals use only blocks closed by the reporting cutoff. The source band stays fixed. The local frozen band always uses the January 1 cutoff minus the chosen delay. Mean scores add ten times any distance outside the interval to its width.</p>
+</details>
+<nav class="links" aria-label="Calendar comparison evidence"><a href="alignment.json" download>All matched results ↓</a>
+<a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/transfer/ALIGNMENT.md">Calendar and score definitions ↗</a>
+<a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/transfer/alignment.py">Replay code ↗</a></nav>
+</section>
 <!-- gb clock -->
 <section class="card clock-audit" id="gb-clock" aria-labelledby="gb-title">
 <p class="kicker">Elexon · 17,520 settlement periods · 365 delivery days</p>

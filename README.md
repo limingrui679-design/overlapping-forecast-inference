@@ -16,6 +16,8 @@ Across 28 calendar offsets, the frozen interval covered 76.8% of later blocks on
 
 In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score. [Methods and results](transfer/README.md)
 
+[**How much does the block calendar matter?**](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#alignment) Keeping test dates and release cutoffs fixed, counting history backwards from the first test block reduced rolling coverage from 77.32% to 76.34% in the eight new regions at a 28-day delay. The score improved from 17.36 to 17.15. [Compare all 1,176 matched settings](transfer/ALIGNMENT.md).
+
 **[Which grids benefit from updating?](vintage/SEQUENCE.md)** Across 25 forecast starts in 2025–26, a rolling interval scored better in nine of 14 regions. Using only reports available before each start lowered the pooled score from 15.98 to 13.85 on 340 matched outcomes. Removing AZPS, SWPP and TVA together reverses the result. [Explore the release comparison ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#sequence)
 
 **[Does waiting improve the forecast?](gb_clock/)** Across all 365 days of 2025 in Great Britain, the national demand forecast available by 22:00 averaged 2.41% error, compared with 2.53% at 16:00. In the fourth quarter the 19:00 forecast was more accurate than the 22:00 forecast. [Compare quarters ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/transfer.html#gb-clock)

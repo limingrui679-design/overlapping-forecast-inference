@@ -18,6 +18,7 @@ jobs:
       - run: cmp validation/results.json showcase/stress.json
       - run: python transfer/replay.py --check
       - run: cmp transfer/results.json showcase/transfer.json
+      - run: node --test tests/alignment.test.cjs
       - run: make verify
   reproduce:
     runs-on: ubuntu-latest
