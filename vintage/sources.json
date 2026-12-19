@@ -1,0 +1,50 @@
+[
+  {
+    "file": "21204532-2025half2.zip",
+    "url": "https://zenodo.org/api/records/21204532/files/eia930-2025half2.zip/content",
+    "archived": "2026-07-06",
+    "sha256": "828bc7998f7024e5498d62b721cc4bc5e2a1c913ed3c698dbd6a972265e665a4"
+  },
+  {
+    "file": "21204532-2026half1.zip",
+    "url": "https://zenodo.org/api/records/21204532/files/eia930-2026half1.zip/content",
+    "archived": "2026-07-06",
+    "sha256": "f0f33b5b829f75cd152bb29e7e7b7c0c6a1639cd6a234cf9706a6227a50f414c"
+  },
+  {
+    "file": "21860237-2026half2.zip",
+    "url": "https://zenodo.org/api/records/21860237/files/eia930-2026half2.zip/content",
+    "archived": "2026-08-17",
+    "sha256": "940617898db4857399d06d23ae8ce8e19a2fd3cbb5ab5f0dab3548cc835bb0b0"
+  },
+  {
+    "file": "22525116-2026half2.zip",
+    "url": "https://zenodo.org/api/records/22525116/files/eia930-2026half2.zip/content",
+    "archived": "2026-09-08",
+    "sha256": "fcb617151eb65c58ad599e8d07b45a144d425ddbb9d105b741008018ea1291dd"
+  },
+  {
+    "file": "23136434-2026half2.zip",
+    "url": "https://zenodo.org/api/records/23136434/files/eia930-2026half2.zip/content",
+    "archived": "2026-10-12",
+    "sha256": "686cec8675a9d0260be6be2315603a63a5d60a7388882d7e765c79f386b1610a"
+  },
+  {
+    "file": "23856424-2026half2.zip",
+    "url": "https://zenodo.org/api/records/23856424/files/eia930-2026half2.zip/content",
+    "archived": "2026-11-02",
+    "sha256": "e863edfa17a0963c4aeeea73f5d01155bbe55cbeb7c554bf12155f2fed8c3117"
+  },
+  {
+    "file": "24649306-2026half2.zip",
+    "url": "https://zenodo.org/api/records/24649306/files/eia930-2026half2.zip/content",
+    "archived": "2026-12-01",
+    "sha256": "cc435a7fc5c8d29c108ad09cef5f28578334568ee1849b97440503fba526324f"
+  },
+  {
+    "file": "25151086-2026half2.zip",
+    "url": "https://zenodo.org/api/records/25151086/files/eia930-2026half2.zip/content",
+    "archived": "2026-12-14",
+    "sha256": "98a1a82664908c28be8041e8041598cb5d49609ebebc6ebf95c02eaa2cd98f25"
+  }
+]
