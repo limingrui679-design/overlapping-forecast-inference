@@ -8,6 +8,7 @@ verify:
 	$(PYTHON) -m operator_clocks.replay --check
 	$(PYTHON) -m operator_clocks.panel --check
 	$(PYTHON) -m nyiso.replay --check
+	$(PYTHON) -m nyiso.revision --check
 	$(PYTHON) vintage/replay.py --check
 	$(PYTHON) vintage/sequence.py --check
 	$(PYTHON) -m unittest discover -s tests

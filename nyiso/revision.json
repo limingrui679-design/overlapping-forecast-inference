@@ -1,0 +1,444 @@
+{
+  "british_data": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2024\u20132025.",
+  "cost": 0.1,
+  "critical_value": 3.2607675,
+  "descriptive_16h": {
+    "days": 282,
+    "days_in_windows": 194,
+    "false_windows_if_compressed": 178,
+    "policies": {
+      "british_gate": {
+        "changed_days_among_scored": 70,
+        "error_pct": 2.9183634,
+        "loss_pct": 2.9744422,
+        "movement_pct": 0.5607881
+      },
+      "fitted": {
+        "changed_days_among_scored": 194,
+        "error_pct": 2.9039806,
+        "loss_pct": 2.9973663,
+        "movement_pct": 0.9338568
+      },
+      "full": {
+        "changed_days_among_scored": 194,
+        "error_pct": 2.9039806,
+        "loss_pct": 2.9973663,
+        "movement_pct": 0.9338568
+      },
+      "half": {
+        "changed_days_among_scored": 194,
+        "error_pct": 2.9558649,
+        "loss_pct": 3.0025577,
+        "movement_pct": 0.4669284
+      },
+      "hold": {
+        "changed_days_among_scored": 0,
+        "error_pct": 3.0879298,
+        "loss_pct": 3.0879298,
+        "movement_pct": 0.0
+      },
+      "local_gate": {
+        "changed_days_among_scored": 189,
+        "error_pct": 2.9054795,
+        "loss_pct": 2.9981139,
+        "movement_pct": 0.926344
+      }
+    },
+    "weeks": 98
+  },
+  "excluded": {
+    "2026-03-12": [
+      "current"
+    ],
+    "2026-03-13": [
+      "prior"
+    ],
+    "2026-05-08": [
+      "week"
+    ],
+    "2026-07-18": [
+      "current"
+    ],
+    "2026-07-19": [
+      "prior"
+    ],
+    "2026-10-12": [
+      "current"
+    ],
+    "2026-10-13": [
+      "prior"
+    ]
+  },
+  "family_size": 45,
+  "first_test_prior": "2025-12-30T07:15:02-05:00",
+  "fit": {
+    "british_gate": 100,
+    "fraction": 1.0,
+    "last_training_day": "2025-12-27",
+    "local_gate": 25,
+    "training_days": 356,
+    "training_gate_losses": {
+      "0": 2.6988606,
+      "100": 2.7299256,
+      "10001": 2.9005139,
+      "200": 2.819873,
+      "25": 2.6958268,
+      "400": 2.8789424,
+      "50": 2.7021083
+    },
+    "training_windows": 332
+  },
+  "freeze_utc": "2025-12-29T05:00:00+00:00",
+  "licence": "https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/",
+  "operator_days": 334,
+  "operator_hours": 8016,
+  "primary": {
+    "days": 327,
+    "days_in_windows": 327,
+    "delete_one_month_british_minus_full_pp": {
+      "1": -0.0129301,
+      "10": -0.0151967,
+      "11": -0.0146623,
+      "2": -0.0247834,
+      "3": -0.0212845,
+      "4": -0.0151836,
+      "5": -0.0193355,
+      "6": -0.0217915,
+      "7": -0.0174039,
+      "8": -0.0129096,
+      "9": -0.023164
+    },
+    "false_windows_if_compressed": 24,
+    "fixed_policy_cost_ranges": {
+      "british_gate": [
+        0.0496833,
+        0.3102761
+      ],
+      "half": [
+        0.3102761,
+        0.3425228
+      ],
+      "hold": [
+        0.3425228,
+        null
+      ],
+      "local_gate": [
+        0.0,
+        0.0496833
+      ]
+    },
+    "paired_differences": {
+      "british_gate_minus_fitted": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.0665541,
+            0.029425
+          ],
+          "28": [
+            -0.0560747,
+            0.0189457
+          ],
+          "7": [
+            -0.0644563,
+            0.0273272
+          ]
+        },
+        "difference_pp": -0.0185645,
+        "lower_loss_windows": 160
+      },
+      "british_gate_minus_full": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.0665541,
+            0.029425
+          ],
+          "28": [
+            -0.0560747,
+            0.0189457
+          ],
+          "7": [
+            -0.0644563,
+            0.0273272
+          ]
+        },
+        "difference_pp": -0.0185645,
+        "lower_loss_windows": 160
+      },
+      "british_gate_minus_half": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.1103573,
+            0.0379652
+          ],
+          "28": [
+            -0.1214078,
+            0.0490157
+          ],
+          "7": [
+            -0.1079558,
+            0.0355637
+          ]
+        },
+        "difference_pp": -0.0361961,
+        "lower_loss_windows": 176
+      },
+      "british_gate_minus_hold": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.3107524,
+            -0.0124645
+          ],
+          "28": [
+            -0.3297902,
+            0.0065732
+          ],
+          "7": [
+            -0.3040513,
+            -0.0191656
+          ]
+        },
+        "difference_pp": -0.1616085,
+        "lower_loss_windows": 175
+      },
+      "british_gate_minus_local_gate": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.0658779,
+            0.0319081
+          ],
+          "28": [
+            -0.0567763,
+            0.0228065
+          ],
+          "7": [
+            -0.0634798,
+            0.02951
+          ]
+        },
+        "difference_pp": -0.0169849,
+        "lower_loss_windows": 159
+      },
+      "fitted_minus_full": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            0.0,
+            0.0
+          ],
+          "28": [
+            0.0,
+            0.0
+          ],
+          "7": [
+            0.0,
+            0.0
+          ]
+        },
+        "difference_pp": 0.0,
+        "lower_loss_windows": 0
+      },
+      "fitted_minus_half": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.1052913,
+            0.0700282
+          ],
+          "28": [
+            -0.1104073,
+            0.0751443
+          ],
+          "7": [
+            -0.1007328,
+            0.0654698
+          ]
+        },
+        "difference_pp": -0.0176315,
+        "lower_loss_windows": 155
+      },
+      "fitted_minus_hold": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.3108708,
+            0.0247829
+          ],
+          "28": [
+            -0.3214979,
+            0.03541
+          ],
+          "7": [
+            -0.3022734,
+            0.0161855
+          ]
+        },
+        "difference_pp": -0.1430439,
+        "lower_loss_windows": 187
+      },
+      "full_minus_hold": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.3108708,
+            0.0247829
+          ],
+          "28": [
+            -0.3214979,
+            0.03541
+          ],
+          "7": [
+            -0.3022734,
+            0.0161855
+          ]
+        },
+        "difference_pp": -0.1430439,
+        "lower_loss_windows": 187
+      },
+      "half_minus_full": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.0700282,
+            0.1052913
+          ],
+          "28": [
+            -0.0751443,
+            0.1104073
+          ],
+          "7": [
+            -0.0654698,
+            0.1007328
+          ]
+        },
+        "difference_pp": 0.0176315,
+        "lower_loss_windows": 142
+      },
+      "half_minus_hold": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.2190029,
+            -0.031822
+          ],
+          "28": [
+            -0.2304528,
+            -0.020372
+          ],
+          "7": [
+            -0.2105207,
+            -0.0403042
+          ]
+        },
+        "difference_pp": -0.1254124,
+        "lower_loss_windows": 215
+      },
+      "local_gate_minus_fitted": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.0069451,
+            0.0037859
+          ],
+          "28": [
+            -0.0070848,
+            0.0039255
+          ],
+          "7": [
+            -0.0062148,
+            0.0030555
+          ]
+        },
+        "difference_pp": -0.0015796,
+        "lower_loss_windows": 38
+      },
+      "local_gate_minus_full": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.0069451,
+            0.0037859
+          ],
+          "28": [
+            -0.0070848,
+            0.0039255
+          ],
+          "7": [
+            -0.0062148,
+            0.0030555
+          ]
+        },
+        "difference_pp": -0.0015796,
+        "lower_loss_windows": 38
+      },
+      "local_gate_minus_half": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.1072465,
+            0.0688242
+          ],
+          "28": [
+            -0.1128294,
+            0.0744071
+          ],
+          "7": [
+            -0.1025597,
+            0.0641373
+          ]
+        },
+        "difference_pp": -0.0192112,
+        "lower_loss_windows": 155
+      },
+      "local_gate_minus_hold": {
+        "bonferroni_bartlett_pp": {
+          "14": [
+            -0.3121741,
+            0.0229269
+          ],
+          "28": [
+            -0.3230714,
+            0.0338243
+          ],
+          "7": [
+            -0.3036687,
+            0.0144216
+          ]
+        },
+        "difference_pp": -0.1446236,
+        "lower_loss_windows": 187
+      }
+    },
+    "policies": {
+      "british_gate": {
+        "changed_days_among_scored": 128,
+        "error_pct": 2.6889886,
+        "loss_pct": 2.7579137,
+        "movement_pct": 0.6892518
+      },
+      "fitted": {
+        "changed_days_among_scored": 326,
+        "error_pct": 2.6730551,
+        "loss_pct": 2.7764783,
+        "movement_pct": 1.0342319
+      },
+      "full": {
+        "changed_days_among_scored": 326,
+        "error_pct": 2.6730551,
+        "loss_pct": 2.7764783,
+        "movement_pct": 1.0342319
+      },
+      "half": {
+        "changed_days_among_scored": 326,
+        "error_pct": 2.7423982,
+        "loss_pct": 2.7941098,
+        "movement_pct": 0.5171159
+      },
+      "hold": {
+        "changed_days_among_scored": 0,
+        "error_pct": 2.9195222,
+        "loss_pct": 2.9195222,
+        "movement_pct": 0.0
+      },
+      "local_gate": {
+        "changed_days_among_scored": 315,
+        "error_pct": 2.6722175,
+        "loss_pct": 2.7748986,
+        "movement_pct": 1.0268119
+      }
+    },
+    "weeks": 297
+  },
+  "test_manifest_sha256": "a87202287936ec6bd007c335d16bc2eac9062fb8f9738f550dbb7fb1334b2515",
+  "training_data_sha256": "a89e29a75b2fb3507397d0883d3d0ef8ed7e72cdd4aba8093e1538ba48637963"
+}

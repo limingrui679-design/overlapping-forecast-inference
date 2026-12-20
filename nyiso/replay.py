@@ -27,10 +27,10 @@ def midnight(day):
     return datetime.combine(day, datetime.min.time(), tzinfo=EAST).astimezone(UTC)
 
 
-def read():
+def read(path=HERE / "hours.csv.gz", years=YEARS, *, with_eia=True):
     ledger = {}
     days = defaultdict(list)
-    with gzip.open(HERE / "hours.csv.gz", "rt") as f:
+    with gzip.open(path, "rt") as f:
         for row in csv.DictReader(f):
             hour = datetime.fromisoformat(row["utc"]).astimezone(UTC)
             day = hour.astimezone(EAST).date()
@@ -41,9 +41,12 @@ def read():
             row["load_clock"] = datetime.fromisoformat(row["load_clock"])
             if row["load"] <= 0 or row["load_clock"] < hour + HOUR:
                 raise ValueError(f"Invalid realised load {hour}")
-            if day.year not in YEARS:
+            if day.year not in years:
                 continue
-            for k in ("forecast", "prior", "eia_forecast", "eia_load"):
+            forecasts = ("forecast", "prior")
+            if with_eia:
+                forecasts += ("eia_forecast", "eia_load")
+            for k in forecasts:
                 row[k] = int(row[k])
             for k in ("file_clock", "prior_clock"):
                 row[k] = datetime.fromisoformat(row[k])

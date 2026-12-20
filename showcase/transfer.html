@@ -5,6 +5,7 @@
 <body style="--ink:#874525;--zero:0.000000%">
 <header><strong>Overlapping Forecast Inference</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">14 grid operators · 28 calendar offsets · 3 reporting lags</p><h1>Will an 80% interval travel to a new grid?</h1></div><p>In eight new regions with a 28-day reporting delay, frozen source intervals cover 59.76% of future blocks. Rolling local intervals cover 77.32%. A wider envelope reaches 83.61% at a slightly worse interval score.</p></div>
+<nav class="links" aria-label="New comparison"><a href="#new-york-cost">When does a forecast revision pay? ↓</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Coverage and the price of wider intervals</h2>
 <label for="view">Compare<select id="view"><option value="v1">Unseen · 28 d delay</option><option value="v2">Unseen · 0 d delay</option><option value="v3">Unseen · 84 d delay</option><option value="v4">Original · 28 d delay</option><option value="v5">Original · 0 d delay</option><option value="v6">Original · 84 d delay</option><option value="v7">AZPS · 28 d delay</option><option value="v8">BPAT · 28 d delay</option><option value="v9">DUK · 28 d delay</option><option value="v10">FPL · 28 d delay</option><option value="v11">PACE · 28 d delay</option><option value="v12">SOCO · 28 d delay</option><option value="v13">SWPP · 28 d delay</option><option value="v14">TVA · 28 d delay</option><option value="v15">CISO · 28 d delay</option><option value="v16">ERCO · 28 d delay</option><option value="v17">ISNE · 28 d delay</option><option value="v18">MISO · 28 d delay</option><option value="v19">NYIS · 28 d delay</option><option value="v20">PJM · 28 d delay</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -178,6 +179,24 @@
 </nav>
 </section>
 <!-- /operator clocks -->
+<section class="card" id="new-york-cost" aria-labelledby="new-york-cost-title" style="margin:24px 0;scroll-margin-top:18px">
+  <div class="meta">
+    <h2 id="new-york-cost-title">When does a forecast revision pay?</h2>
+    <label hidden id="new-york-cost-picker">Revision price <select id="new-york-cost-choice"><option value="0">0.00</option><option value="3">0.03</option><option value="4">0.04</option><option value="5">0.05</option><option value="10" selected>0.10</option><option value="20">0.20</option><option value="30">0.30</option><option value="31">0.31</option><option value="32">0.32</option><option value="40">0.40</option><option value="50">0.50</option><option value="75">0.75</option><option value="100">1.00</option></select></label>
+  </div>
+  <p class="hint">New York, January to November 2026. Compare six policies on the same 297 complete seven-day windows. Change the price of revising one unit relative to one unit of forecast error.</p>
+  <div hidden id="new-york-cost-results">
+    <table>
+      <caption>Average shares of daily demand. Total loss adds the selected price times volume moved to error.</caption>
+      <thead><tr><th scope="col">Plan</th><th scope="col">Days changed</th><th scope="col">Error</th><th scope="col">Volume moved</th><th scope="col">Total loss</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="new-york-cost-summary" role="status" style="margin:16px 0 0;font-weight:600"></p>
+  </div>
+  <p class="hint">At 0.10 the British threshold revised 198 fewer days than full updating. Its small loss advantage remained uncertain after adjustment for overlapping windows and multiple comparisons. The fitted New York fraction was 100%.</p>
+  <a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/nyiso/REVISION.md">Read the method and reproduce the results ↗</a>
+</section>
+<script defer src="new-york-cost.js"></script>
 <section class="card" aria-labelledby="nyiso">
 <p class="kicker">New York · 17,544 delivery hours · 2024 and 2025</p>
 <h2 id="nyiso">How much does a newer forecast help?</h2>

@@ -8,6 +8,7 @@
 | Finite covariance | Linear recurrence compared with dense Toeplitz covariance |
 | Robust interval | Bartlett sandwich checked against an independently constructed weight matrix |
 | Calendar gaps | Window counts checked against a complete pandas date index |
+| [2026 rule transfer](nyiso/REVISION.md) | Independent local-date filters, weighted loss derivative, 45 dense covariance checks and 1,001 cost comparisons in the [transfer tests](tests/test_revision.py) |
 | Bootstrap | Primitive resamples checked against explicit reconstructed windows, with location invariance |
 | Coverage uncertainty | Seeded experiments, Wilson bounds, MC standard error, widths and bias |
 | Edge cases | Constant shifts, invalid inputs, missing dates and unscreened sensitivity |

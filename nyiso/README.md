@@ -1,5 +1,7 @@
 # What is a newer New York load forecast worth?
 
+[Follow the comparison into 2026](REVISION.md) with a British revision rule, New York training data and a price for changing an existing schedule.
+
 For the **same delivery hours**, the newer NYISO file reduced average daily error by **0.27 percentage points in 2024** and **0.30 in 2025** versus the previous forecast. A comparison to demand one week earlier alone would suggest a much larger gain. The earlier operator forecast is the tougher benchmark.
 
 | Delivery year | Eligible local days | Day-ahead error | Previous file error | Prior-week error | Seven-day windows favouring day-ahead over previous |
