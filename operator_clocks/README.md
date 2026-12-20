@@ -25,6 +25,8 @@ We use the [ISO New England system-load chart](https://www.iso-ne.com/isoexpress
 
 ## Texas • publication time
 
+[Extend the frozen five-day run to six days and eight zones](ZONES.md). The December 20 catalog adds December 18 delivery. The figures below preserve the original sample for comparison.
+
 ERCOT's [hourly forecast](https://www.ercot.com/mp/data-products/data-product-details?id=NP3-561-CD) and [actual load](https://www.ercot.com/mp/data-products/data-product-details?id=NP6-345-CD) catalogs provide `PublishDate` with an explicit offset. Intersect **every** date having 24 preceding-day issues, the realised load and the preceding week's load in the captured catalogs. This yields December 13–17, 2026. We compare each of 24 editions against the same 24 delivery hours on each date. That gives 2,880 pairs but only 120 distinct hourly outcomes and five days.
 
 | Prior-day publication, Central | 00:30 | 05:30 | 12:30 | 18:30 | 23:30 | Prior week |

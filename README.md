@@ -8,6 +8,8 @@ Seven-day windows share days. Regional electricity forecasts also share demand s
 
 [Test future four-week predictions](https://limingrui679-design.github.io/overlapping-forecast-inference/blocks.html) · [22 later periods](comparisons/BLOCKS.md)
 
+**[What the Texas total hides](https://limingrui679-design.github.io/overlapping-forecast-inference/texas.html)** · [Study and sources](operator_clocks/ZONES.md). On December 18 the same forecast update moved the system total by 0.48% and the eight zones by 1.02% before offsets. Try all 276 pairs of publication times and change the cost of local mismatches.
+
 **[Should New York adopt a British rule for revising load plans?](nyiso/REVISION.md)** On 297 overlapping weeks in January–November 2026, the British rule changed 128 daily plans against 326 for full revision. At a modelled change cost of 0.10 the British rule had lower average loss, but the adjusted intervals against full revision all included zero. [See how the preferred plan changes with cost](nyiso/REVISION.md#what-would-change-the-decision).
 
 **[Shift the calendar ↗](https://limingrui679-design.github.io/overlapping-forecast-inference/stress.html)** · 6 regions · 28 phases · 196 comparisons

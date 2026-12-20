@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare all 276 pairs of next-day Texas load forecasts. Inspect offsetting changes across eight weather zones and the cost of revising a plan.">
+<title>What the Texas total hides · Overlapping Forecast Inference</title>
+<link rel="stylesheet" href="texas.css">
+<script defer src="zone-data.js"></script>
+<script defer src="texas.js"></script>
+</head>
+<body>
+<header><a href="./">Overlapping Forecast Inference</a><a href="transfer.html#timing">← Timing study</a></header>
+<main>
+<div class="intro">
+  <p class="tag">ERCOT &nbsp; / &nbsp; Texas &nbsp; / &nbsp; December 13–18, 2026</p>
+  <h1>What the Texas total hides</h1>
+  <p>On December 18, one rule kept the earlier plan. Counting changes in each weather zone separately triggered an update. Both rules used the same forecasts and a 1% threshold.</p>
+</div>
+<div id="waiting" role="status">Loading the published results. <a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/operator_clocks/ZONES.md">Read the study and tables</a>.</div>
+<div id="study" hidden>
+<section aria-labelledby="daily">
+ <div class="top"><div><p class="tag">01 &nbsp; / &nbsp; Previous day, 15:30 → 21:30 Central</p><h2 id="daily">Where did the changes cancel?</h2></div>
+ <label>Delivery date<select id="day"></select></label></div>
+ <div class="pair" aria-live="polite" aria-atomic="true">
+ <div><span>Total the zones first</span><div><b id="net"></b> <strong id="net-action"></strong></div></div>
+ <div><span>Count each change first</span><div><b id="gross"></b> <strong id="gross-action"></strong></div></div>
+ </div>
+ <figure>
+  <figcaption>Forecast changes by delivery hour <small>MW · Absolute magnitudes</small></figcaption>
+  <div class="chart" aria-hidden="true"><div class="axis"><span>2,000</span><span>1,500</span><span>1,000</span><span>500</span><span>0</span></div><div id="bars"></div></div>
+  <div class="legend"><span>Net change across Texas</span><span>Additional movement hidden by offsetting changes</span></div>
+ </figure>
+ <p id="peak"></p>
+ <details><summary>Inspect increases, decreases and net changes for all 24 hours</summary>
+  <table><caption id="caption"></caption><thead><tr><th>Start</th><th>Up</th><th>Down</th><th>Net</th><th>Total</th></tr></thead><tbody id="hours"></tbody></table>
+ </details>
+ <p class="note">Each hour uses the same eight weather zones. Net change adds signed revisions before taking the absolute value. Total movement adds their magnitudes. Both daily percentages divide by the earlier forecast.</p>
+</section>
+<section id="policies" aria-labelledby="comparison">
+ <div class="top"><div><p class="tag">02 &nbsp; / &nbsp; All six delivery dates</p><h2 id="comparison">Which plan should change?</h2></div>
+ <button id="reset" type="button">Reset comparison</button></div>
+ <p>Choose two publication times on the day before delivery. Use the slider to decide how much weight to give local errors and local changes when scoring each plan.</p>
+ <div class="controls">
+   <label>Original edition<select id="early"></select></label>
+   <label>Later edition<select id="late"></select></label>
+   <label class="scale">Local weight <output id="share" for="blend"></output><input type="range" min="0" max="100" step="1" id="blend"></label>
+ </div>
+ <p id="decision" role="status"></p>
+ <table class="loss"><caption>Mean daily loss as a percentage of demand · Lower is better</caption>
+ <thead><tr><th>Rule</th><th>System</th><th>Local</th><th>Selected</th></tr></thead><tbody id="scores"></tbody></table>
+ <p id="switches"></p>
+ <details><summary>How the five rules work</summary>
+  <ul>
+   <li><b>Keep</b> leaves all 24 hours unchanged. <b>Replace</b> takes the entire later edition.</li>
+   <li><b>System trigger</b> replaces the plan if the sum of absolute changes in hourly Texas totals reaches 1% of the previous forecast.</li>
+   <li><b>Gross trigger</b> uses the same test but counts every zone’s change before adding across zones.</li>
+   <li><b>Zone decisions</b> apply the 1% test separately to each zone using its own earlier volume.</li>
+  </ul>
+  <p>Each score adds 0.10 units per unit moved to one unit per unit of absolute error. The system score nets the eight zones within the hour. The local score counts each zone separately. Each day has equal weight. The slider changes scoring alone.</p>
+ </details>
+</section>
+<section aria-labelledby="scope">
+ <p class="tag">03 &nbsp; / &nbsp; Reading the evidence</p>
+ <h2 id="scope">One extra day changes a tie</h2>
+ <p>With the 15:30 and 21:30 editions, the two whole-plan triggers agree on the first five days. December 18 is their only disagreement. Remove December 14 instead and always replacing the plan wins on the system score.</p>
+ <p>All 276 time pairs reuse the same 144 delivery hours. These are six dates in one week. The cost ratio is illustrative. No trading outcome or operator action is observed.</p>
+ <nav><a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/operator_clocks/ZONES.md">Method and source records ↗</a><a href="https://github.com/limingrui679-design/overlapping-forecast-inference/blob/main/operator_clocks/zone_decisions.json">All results ↗</a><a href="transfer.html#new-york-cost">New York comparison →</a></nav>
+</section>
+</div>
+</main>
+</body>
+</html>

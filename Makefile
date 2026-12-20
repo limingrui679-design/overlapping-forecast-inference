@@ -1,6 +1,7 @@
 PYTHON ?= python
 .PHONY: verify reproduce analyze
 verify:
+	$(PYTHON) -m operator_clocks.zone_decisions --check
 	$(PYTHON) -m transfer.alignment --check
 	$(PYTHON) -m gb_clock.replay --check
 	$(PYTHON) -m gb_clock.decision --check
